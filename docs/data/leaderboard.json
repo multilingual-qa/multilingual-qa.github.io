@@ -40,7 +40,7 @@
       },
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -90,6 +90,23 @@
        "rank": 4
       },
       {
+       "team": "BanglaCraft",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-02T11:43:55.252822Z",
+       "scores": {
+        "BERTScore-F1": 0.520655,
+        "BERTScore-P": 0.570257,
+        "BERTScore-R": 0.491364,
+        "ROUGE-1": 0.211448,
+        "ROUGE-2": 0.055789,
+        "ROUGE-L": 0.179518,
+        "METEOR": 0.127925,
+        "BLEU": 0.027381
+       },
+       "rank": 5
+      },
+      {
        "team": "Team_ss",
        "method": "",
        "baseline": false,
@@ -104,13 +121,13 @@
         "METEOR": 0.127453,
         "BLEU": 0.031932
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "IUBAT-RaRa",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-11-19T19:05:32.865706Z",
+       "submittedAt": "2026-12-03T10:22:46.372802Z",
        "scores": {
         "BERTScore-F1": 0.514306,
         "BERTScore-P": 0.566736,
@@ -121,7 +138,7 @@
         "METEOR": 0.139365,
         "BLEU": 0.043671
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "LinguaMind AI",
@@ -138,7 +155,7 @@
         "METEOR": 0.116627,
         "BLEU": 0.018758
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "BLP27_Organizers",
@@ -172,7 +189,7 @@
         "METEOR": 0.102516,
         "BLEU": 0.008157
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "UpsideDown",
@@ -189,7 +206,7 @@
         "METEOR": 0.10459,
         "BLEU": 0.01191
        },
-       "rank": 9
+       "rank": 10
       }
      ]
     },
@@ -208,7 +225,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -275,6 +292,23 @@
        "rank": 4
       },
       {
+       "team": "IUBAT-RaRa",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-03T10:22:46.372802Z",
+       "scores": {
+        "BERTScore-F1": 0.569008,
+        "BERTScore-P": 0.60506,
+        "BERTScore-R": 0.543857,
+        "ROUGE-1": 0.283678,
+        "ROUGE-2": 0.076202,
+        "ROUGE-L": 0.212925,
+        "METEOR": 0.183798,
+        "BLEU": 0.049972
+       },
+       "rank": 5
+      },
+      {
        "team": "BLP27_Organizers",
        "method": "Baseline",
        "baseline": true,
@@ -306,7 +340,7 @@
         "METEOR": 0.168484,
         "BLEU": 0.042241
        },
-       "rank": 5
+       "rank": 6
       }
      ]
     },
@@ -325,7 +359,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -375,6 +409,23 @@
        "rank": 3
       },
       {
+       "team": "IUBAT-RaRa",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-03T10:22:46.372802Z",
+       "scores": {
+        "BERTScore-F1": 0.503327,
+        "BERTScore-P": 0.534028,
+        "BERTScore-R": 0.486052,
+        "ROUGE-1": 0.237734,
+        "ROUGE-2": 0.073283,
+        "ROUGE-L": 0.218743,
+        "METEOR": 0.162864,
+        "BLEU": 0.03156
+       },
+       "rank": 4
+      },
+      {
        "team": "StrongBow",
        "method": "",
        "baseline": false,
@@ -389,7 +440,7 @@
         "METEOR": 0.142029,
         "BLEU": 0.007444
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "BLP27_Organizers",
@@ -423,7 +474,7 @@
         "METEOR": 0.114307,
         "BLEU": 0.017311
        },
-       "rank": 5
+       "rank": 6
       }
      ]
     },
@@ -442,7 +493,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -524,6 +575,23 @@
         "BLEU": 0.021407
        },
        "rank": 4
+      },
+      {
+       "team": "IUBAT-RaRa",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-03T10:22:46.372802Z",
+       "scores": {
+        "BERTScore-F1": 0.468129,
+        "BERTScore-P": 0.470552,
+        "BERTScore-R": 0.47956,
+        "ROUGE-1": 0.201001,
+        "ROUGE-2": 0.063074,
+        "ROUGE-L": 0.169035,
+        "METEOR": 0.14643,
+        "BLEU": 0.047371
+       },
+       "rank": 5
       }
      ]
     },
@@ -542,7 +610,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -776,7 +844,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -910,7 +978,7 @@
       },
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -1010,7 +1078,7 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "Qwen3.5-4B + BGE-M3 RAG + MBR (mix_v7)",
+       "method": "(mix_v7)",
        "baseline": false,
        "submittedAt": "2026-12-02T05:36:10.972411Z",
        "scores": {
@@ -1115,5 +1183,5 @@
    }
   }
  ],
- "updated": "2026-12-02T08:59:44Z"
+ "updated": "2026-12-03T11:33:38Z"
 }
