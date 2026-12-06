@@ -207,6 +207,23 @@
         "BLEU": 0.01191
        },
        "rank": 10
+      },
+      {
+       "team": "Choturongo",
+       "method": "Qwen3-4B-SFT-Ep2",
+       "baseline": false,
+       "submittedAt": "2026-12-06T06:44:35.050395Z",
+       "scores": {
+        "BERTScore-F1": 0.477411,
+        "BERTScore-P": 0.500351,
+        "BERTScore-R": 0.466065,
+        "ROUGE-1": 0.160908,
+        "ROUGE-2": 0.025848,
+        "ROUGE-L": 0.131423,
+        "METEOR": 0.092351,
+        "BLEU": 0.011315
+       },
+       "rank": 11
       }
      ]
     },
@@ -1183,5 +1200,5 @@
    }
   }
  ],
- "updated": "2026-12-03T11:33:38Z"
+ "updated": "2026-12-06T13:27:57Z"
 }
