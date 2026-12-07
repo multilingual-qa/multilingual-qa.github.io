@@ -409,6 +409,23 @@
        "rank": 2
       },
       {
+       "team": "Choturongo",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:39:00.099285Z",
+       "scores": {
+        "BERTScore-F1": 0.521903,
+        "BERTScore-P": 0.541722,
+        "BERTScore-R": 0.51337,
+        "ROUGE-1": 0.243602,
+        "ROUGE-2": 0.068654,
+        "ROUGE-L": 0.221814,
+        "METEOR": 0.165675,
+        "BLEU": 0.025027
+       },
+       "rank": 3
+      },
+      {
        "team": "LinguaMind AI",
        "method": "",
        "baseline": false,
@@ -423,7 +440,7 @@
         "METEOR": 0.153493,
         "BLEU": 0.026693
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "IUBAT-RaRa",
@@ -440,7 +457,7 @@
         "METEOR": 0.162864,
         "BLEU": 0.03156
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "StrongBow",
@@ -457,7 +474,7 @@
         "METEOR": 0.142029,
         "BLEU": 0.007444
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "BLP27_Organizers",
@@ -491,7 +508,7 @@
         "METEOR": 0.114307,
         "BLEU": 0.017311
        },
-       "rank": 6
+       "rank": 7
       }
      ]
     },
@@ -726,6 +743,23 @@
         "BLEU": 0.009676
        },
        "rank": null
+      },
+      {
+       "team": "NITM AI LAB",
+       "method": "2B-01",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:07:52.541437Z",
+       "scores": {
+        "BERTScore-F1": 0.506302,
+        "BERTScore-P": 0.514765,
+        "BERTScore-R": 0.506415,
+        "ROUGE-1": 0.203403,
+        "ROUGE-2": 0.036495,
+        "ROUGE-L": 0.162924,
+        "METEOR": 0.129155,
+        "BLEU": 0.017159
+       },
+       "rank": 6
       }
      ]
     },
@@ -794,6 +828,23 @@
        "rank": 3
       },
       {
+       "team": "NITM AI LAB",
+       "method": "2B-01",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:07:52.541437Z",
+       "scores": {
+        "BERTScore-F1": 0.565998,
+        "BERTScore-P": 0.557533,
+        "BERTScore-R": 0.578129,
+        "ROUGE-1": 0.306114,
+        "ROUGE-2": 0.060837,
+        "ROUGE-L": 0.199696,
+        "METEOR": 0.227118,
+        "BLEU": 0.032655
+       },
+       "rank": 4
+      },
+      {
        "team": "StrongBow",
        "method": "",
        "baseline": false,
@@ -808,7 +859,7 @@
         "METEOR": 0.192295,
         "BLEU": 0.073741
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "DeshiQA",
@@ -825,7 +876,7 @@
         "METEOR": 0.187538,
         "BLEU": 0.04871
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "BLP27_Organizers",
@@ -911,6 +962,23 @@
        "rank": 3
       },
       {
+       "team": "NITM AI LAB",
+       "method": "2B-01",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:07:52.541437Z",
+       "scores": {
+        "BERTScore-F1": 0.528202,
+        "BERTScore-P": 0.538393,
+        "BERTScore-R": 0.527455,
+        "ROUGE-1": 0.225439,
+        "ROUGE-2": 0.0605,
+        "ROUGE-L": 0.20062,
+        "METEOR": 0.165724,
+        "BLEU": 0.029329
+       },
+       "rank": 4
+      },
+      {
        "team": "StrongBow",
        "method": "",
        "baseline": false,
@@ -925,7 +993,7 @@
         "METEOR": 0.152095,
         "BLEU": 0.016296
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "BLP27_Organizers",
@@ -959,7 +1027,7 @@
         "METEOR": 0.145912,
         "BLEU": 0.021864
        },
-       "rank": 5
+       "rank": 6
       }
      ]
     },
@@ -1077,6 +1145,23 @@
         "BLEU": 0.021763
        },
        "rank": null
+      },
+      {
+       "team": "NITM AI LAB",
+       "method": "2B-01",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:07:52.541437Z",
+       "scores": {
+        "BERTScore-F1": 0.451075,
+        "BERTScore-P": 0.428462,
+        "BERTScore-R": 0.490933,
+        "ROUGE-1": 0.180462,
+        "ROUGE-2": 0.043458,
+        "ROUGE-L": 0.134845,
+        "METEOR": 0.146413,
+        "BLEU": 0.021383
+       },
+       "rank": 6
       }
      ]
     },
@@ -1194,11 +1279,28 @@
         "BLEU": 0.022428
        },
        "rank": null
+      },
+      {
+       "team": "NITM AI LAB",
+       "method": "2B-01",
+       "baseline": false,
+       "submittedAt": "2026-12-07T09:07:52.541437Z",
+       "scores": {
+        "BERTScore-F1": 0.512894,
+        "BERTScore-P": 0.509788,
+        "BERTScore-R": 0.525733,
+        "ROUGE-1": 0.228854,
+        "ROUGE-2": 0.050323,
+        "ROUGE-L": 0.174521,
+        "METEOR": 0.167103,
+        "BLEU": 0.025132
+       },
+       "rank": 6
       }
      ]
     }
    }
   }
  ],
- "updated": "2026-12-06T13:27:57Z"
+ "updated": "2026-12-07T15:17:20Z"
 }
