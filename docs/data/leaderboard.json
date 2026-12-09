@@ -275,6 +275,23 @@
        "rank": 2
       },
       {
+       "team": "Choturongo",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-08T18:52:08.658027Z",
+       "scores": {
+        "BERTScore-F1": 0.588023,
+        "BERTScore-P": 0.601217,
+        "BERTScore-R": 0.579484,
+        "ROUGE-1": 0.317608,
+        "ROUGE-2": 0.082595,
+        "ROUGE-L": 0.227911,
+        "METEOR": 0.21083,
+        "BLEU": 0.048261
+       },
+       "rank": 3
+      },
+      {
        "team": "LinguaMind AI",
        "method": "",
        "baseline": false,
@@ -289,7 +306,7 @@
         "METEOR": 0.21015,
         "BLEU": 0.078602
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "Dexter",
@@ -306,7 +323,7 @@
         "METEOR": 0.204793,
         "BLEU": 0.064489
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "IUBAT-RaRa",
@@ -323,7 +340,7 @@
         "METEOR": 0.183798,
         "BLEU": 0.049972
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "BLP27_Organizers",
@@ -357,7 +374,7 @@
         "METEOR": 0.168484,
         "BLEU": 0.042241
        },
-       "rank": 6
+       "rank": 7
       }
      ]
     },
@@ -1387,5 +1404,5 @@
    }
   }
  ],
- "updated": "2026-12-08T16:41:41Z"
+ "updated": "2026-12-09T02:36:54Z"
 }
