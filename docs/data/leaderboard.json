@@ -22,6 +22,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "SOLID",
+       "method": "SOLID-rag-2A-perlang",
+       "baseline": false,
+       "submittedAt": "2026-12-10T18:12:13.906966Z",
+       "scores": {
+        "BERTScore-F1": 0.570658,
+        "BERTScore-P": 0.586758,
+        "BERTScore-R": 0.566727,
+        "ROUGE-1": 0.282262,
+        "ROUGE-2": 0.110877,
+        "ROUGE-L": 0.235602,
+        "METEOR": 0.207296,
+        "BLEU": 0.093949
+       },
+       "rank": 1
+      },
+      {
        "team": "Court of the Crimson King",
        "method": "",
        "baseline": false,
@@ -36,7 +53,7 @@
         "METEOR": 0.261068,
         "BLEU": 0.189323
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Learners",
@@ -53,7 +70,7 @@
         "METEOR": 0.174866,
         "BLEU": 0.042109
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Open Weight Human",
@@ -70,7 +87,7 @@
         "METEOR": 0.231407,
         "BLEU": 0.163822
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "BanglaBridge",
@@ -87,7 +104,7 @@
         "METEOR": 0.220026,
         "BLEU": 0.134412
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Choturongo",
@@ -103,23 +120,6 @@
         "ROUGE-L": 0.197461,
         "METEOR": 0.162052,
         "BLEU": 0.031659
-       },
-       "rank": 5
-      },
-      {
-       "team": "SOLID",
-       "method": "SOLID-tfidf-baseline",
-       "baseline": false,
-       "submittedAt": "2026-12-06T12:30:58.228413Z",
-       "scores": {
-        "BERTScore-F1": 0.532599,
-        "BERTScore-P": 0.556106,
-        "BERTScore-R": 0.524713,
-        "ROUGE-1": 0.256106,
-        "ROUGE-2": 0.140533,
-        "ROUGE-L": 0.230037,
-        "METEOR": 0.202332,
-        "BLEU": 0.14683
        },
        "rank": 6
       },
@@ -258,6 +258,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "SOLID",
+       "method": "SOLID-rag-2A-perlang",
+       "baseline": false,
+       "submittedAt": "2026-12-10T18:12:13.906966Z",
+       "scores": {
+        "BERTScore-F1": 0.608844,
+        "BERTScore-P": 0.613455,
+        "BERTScore-R": 0.608385,
+        "ROUGE-1": 0.362007,
+        "ROUGE-2": 0.126298,
+        "ROUGE-L": 0.263632,
+        "METEOR": 0.269425,
+        "BLEU": 0.114987
+       },
+       "rank": 1
+      },
+      {
        "team": "Learners",
        "method": "(mix_v7)",
        "baseline": false,
@@ -272,7 +289,7 @@
         "METEOR": 0.236045,
         "BLEU": 0.068975
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Team_ss",
@@ -289,7 +306,7 @@
         "METEOR": 0.222668,
         "BLEU": 0.087329
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Choturongo",
@@ -306,7 +323,7 @@
         "METEOR": 0.21083,
         "BLEU": 0.048261
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "LinguaMind AI",
@@ -323,7 +340,7 @@
         "METEOR": 0.21015,
         "BLEU": 0.078602
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Dexter",
@@ -340,7 +357,7 @@
         "METEOR": 0.204793,
         "BLEU": 0.064489
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "IUBAT-RaRa",
@@ -356,23 +373,6 @@
         "ROUGE-L": 0.212925,
         "METEOR": 0.183798,
         "BLEU": 0.049972
-       },
-       "rank": 6
-      },
-      {
-       "team": "SOLID",
-       "method": "SOLID-tfidf-baseline",
-       "baseline": false,
-       "submittedAt": "2026-12-06T12:30:58.228413Z",
-       "scores": {
-        "BERTScore-F1": 0.561187,
-        "BERTScore-P": 0.572834,
-        "BERTScore-R": 0.556127,
-        "ROUGE-1": 0.332905,
-        "ROUGE-2": 0.162765,
-        "ROUGE-L": 0.274302,
-        "METEOR": 0.258438,
-        "BLEU": 0.175881
        },
        "rank": 7
       },
@@ -426,6 +426,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "SOLID",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
+       "scores": {
+        "BERTScore-F1": 0.599814,
+        "BERTScore-P": 0.602438,
+        "BERTScore-R": 0.61006,
+        "ROUGE-1": 0.310199,
+        "ROUGE-2": 0.110415,
+        "ROUGE-L": 0.263882,
+        "METEOR": 0.2518,
+        "BLEU": 0.061321
+       },
+       "rank": 1
+      },
+      {
        "team": "Learners",
        "method": "(mix_v7)",
        "baseline": false,
@@ -440,7 +457,7 @@
         "METEOR": 0.212252,
         "BLEU": 0.036207
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Team_ss",
@@ -457,7 +474,7 @@
         "METEOR": 0.178585,
         "BLEU": 0.03269
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Choturongo",
@@ -474,7 +491,7 @@
         "METEOR": 0.165675,
         "BLEU": 0.025027
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "LinguaMind AI",
@@ -491,7 +508,7 @@
         "METEOR": 0.153493,
         "BLEU": 0.026693
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "IUBAT-RaRa",
@@ -508,7 +525,7 @@
         "METEOR": 0.162864,
         "BLEU": 0.03156
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "StrongBow",
@@ -525,7 +542,7 @@
         "METEOR": 0.142029,
         "BLEU": 0.007444
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "BLP27_Organizers",
@@ -543,23 +560,6 @@
         "BLEU": 0.007339
        },
        "rank": null
-      },
-      {
-       "team": "SOLID",
-       "method": "SOLID-tfidf-baseline",
-       "baseline": false,
-       "submittedAt": "2026-12-06T12:30:58.228413Z",
-       "scores": {
-        "BERTScore-F1": 0.453736,
-        "BERTScore-P": 0.458755,
-        "BERTScore-R": 0.457107,
-        "ROUGE-1": 0.156682,
-        "ROUGE-2": 0.030616,
-        "ROUGE-L": 0.141309,
-        "METEOR": 0.10751,
-        "BLEU": 0.020265
-       },
-       "rank": 7
       },
       {
        "team": "DeshiQA",
@@ -594,6 +594,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "SOLID",
+       "method": "SOLID-rag-2A-perlang",
+       "baseline": false,
+       "submittedAt": "2026-12-10T18:12:13.906966Z",
+       "scores": {
+        "BERTScore-F1": 0.518451,
+        "BERTScore-P": 0.513991,
+        "BERTScore-R": 0.540084,
+        "ROUGE-1": 0.25764,
+        "ROUGE-2": 0.092993,
+        "ROUGE-L": 0.213422,
+        "METEOR": 0.207085,
+        "BLEU": 0.075725
+       },
+       "rank": 1
+      },
+      {
        "team": "Learners",
        "method": "(mix_v7)",
        "baseline": false,
@@ -608,7 +625,7 @@
         "METEOR": 0.201613,
         "BLEU": 0.054466
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Team_ss",
@@ -625,7 +642,7 @@
         "METEOR": 0.162638,
         "BLEU": 0.036016
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Choturongo",
@@ -642,7 +659,7 @@
         "METEOR": 0.186134,
         "BLEU": 0.051024
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "LinguaMind AI",
@@ -659,7 +676,7 @@
         "METEOR": 0.130856,
         "BLEU": 0.027143
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "BLP27_Organizers",
@@ -693,7 +710,7 @@
         "METEOR": 0.118087,
         "BLEU": 0.021407
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "IUBAT-RaRa",
@@ -709,23 +726,6 @@
         "ROUGE-L": 0.169035,
         "METEOR": 0.14643,
         "BLEU": 0.047371
-       },
-       "rank": 6
-      },
-      {
-       "team": "SOLID",
-       "method": "SOLID-tfidf-baseline",
-       "baseline": false,
-       "submittedAt": "2026-12-06T12:30:58.228413Z",
-       "scores": {
-        "BERTScore-F1": 0.463498,
-        "BERTScore-P": 0.456639,
-        "BERTScore-R": 0.48812,
-        "ROUGE-1": 0.200286,
-        "ROUGE-2": 0.078388,
-        "ROUGE-L": 0.16873,
-        "METEOR": 0.163442,
-        "BLEU": 0.083621
        },
        "rank": 7
       }
@@ -763,9 +763,9 @@
       },
       {
        "team": "SOLID",
-       "method": "SOLID-RAG (Gemini 3.1 Flash Lite)",
+       "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T18:29:16.187853Z",
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
        "scores": {
         "BERTScore-F1": 0.570658,
         "BERTScore-P": 0.586758,
@@ -777,6 +777,23 @@
         "BLEU": 0.093949
        },
        "rank": 2
+      },
+      {
+       "team": "DeshiQA",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-10T12:31:16.949139Z",
+       "scores": {
+        "BERTScore-F1": 0.568383,
+        "BERTScore-P": 0.615966,
+        "BERTScore-R": 0.540106,
+        "ROUGE-1": 0.281166,
+        "ROUGE-2": 0.129141,
+        "ROUGE-L": 0.24908,
+        "METEOR": 0.198236,
+        "BLEU": 0.100623
+       },
+       "rank": 3
       },
       {
        "team": "NITM AI LAB",
@@ -793,7 +810,7 @@
         "METEOR": 0.179491,
         "BLEU": 0.049751
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "Learners",
@@ -810,7 +827,7 @@
         "METEOR": 0.171687,
         "BLEU": 0.038741
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Prometheus",
@@ -827,7 +844,7 @@
         "METEOR": 0.23682,
         "BLEU": 0.182275
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "Choturongo",
@@ -843,23 +860,6 @@
         "ROUGE-L": 0.197461,
         "METEOR": 0.162052,
         "BLEU": 0.031659
-       },
-       "rank": 6
-      },
-      {
-       "team": "DeshiQA",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-09T17:03:30.157279Z",
-       "scores": {
-        "BERTScore-F1": 0.522538,
-        "BERTScore-P": 0.589322,
-        "BERTScore-R": 0.480083,
-        "ROUGE-1": 0.201844,
-        "ROUGE-2": 0.046715,
-        "ROUGE-L": 0.174379,
-        "METEOR": 0.112727,
-        "BLEU": 0.014168
        },
        "rank": 7
       },
@@ -964,10 +964,27 @@
        "rank": 1
       },
       {
-       "team": "SOLID",
-       "method": "SOLID-RAG (Gemini 3.1 Flash Lite)",
+       "team": "DeshiQA",
+       "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T18:29:16.187853Z",
+       "submittedAt": "2026-12-10T12:31:16.949139Z",
+       "scores": {
+        "BERTScore-F1": 0.629834,
+        "BERTScore-P": 0.658684,
+        "BERTScore-R": 0.610016,
+        "ROUGE-1": 0.392655,
+        "ROUGE-2": 0.184261,
+        "ROUGE-L": 0.313458,
+        "METEOR": 0.293397,
+        "BLEU": 0.173276
+       },
+       "rank": 2
+      },
+      {
+       "team": "SOLID",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
        "scores": {
         "BERTScore-F1": 0.608844,
         "BERTScore-P": 0.613455,
@@ -978,7 +995,7 @@
         "METEOR": 0.269425,
         "BLEU": 0.114987
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "NITM AI LAB",
@@ -995,7 +1012,7 @@
         "METEOR": 0.267117,
         "BLEU": 0.09442
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "Prometheus",
@@ -1012,7 +1029,7 @@
         "METEOR": 0.313307,
         "BLEU": 0.232136
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Learners",
@@ -1029,7 +1046,7 @@
         "METEOR": 0.312689,
         "BLEU": 0.231885
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "LinguaMind AI",
@@ -1046,7 +1063,7 @@
         "METEOR": 0.247287,
         "BLEU": 0.118035
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "Choturongo",
@@ -1063,7 +1080,7 @@
         "METEOR": 0.19891,
         "BLEU": 0.042154
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "Team_ss",
@@ -1079,23 +1096,6 @@
         "ROUGE-L": 0.241613,
         "METEOR": 0.212982,
         "BLEU": 0.072309
-       },
-       "rank": 8
-      },
-      {
-       "team": "DeshiQA",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-09T17:03:30.157279Z",
-       "scores": {
-        "BERTScore-F1": 0.578737,
-        "BERTScore-P": 0.632523,
-        "BERTScore-R": 0.541335,
-        "ROUGE-1": 0.30396,
-        "ROUGE-2": 0.093951,
-        "ROUGE-L": 0.232005,
-        "METEOR": 0.192052,
-        "BLEU": 0.055915
        },
        "rank": 9
       },
@@ -1167,9 +1167,9 @@
       },
       {
        "team": "SOLID",
-       "method": "SOLID-RAG (Gemini 3.1 Flash Lite)",
+       "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T18:29:16.187853Z",
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
        "scores": {
         "BERTScore-F1": 0.599814,
         "BERTScore-P": 0.602438,
@@ -1237,16 +1237,16 @@
        "team": "DeshiQA",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T17:03:30.157279Z",
+       "submittedAt": "2026-12-10T12:31:16.949139Z",
        "scores": {
-        "BERTScore-F1": 0.554912,
-        "BERTScore-P": 0.585856,
-        "BERTScore-R": 0.537659,
-        "ROUGE-1": 0.263738,
-        "ROUGE-2": 0.078818,
-        "ROUGE-L": 0.237495,
-        "METEOR": 0.183558,
-        "BLEU": 0.026476
+        "BERTScore-F1": 0.566815,
+        "BERTScore-P": 0.599782,
+        "BERTScore-R": 0.548262,
+        "ROUGE-1": 0.273406,
+        "ROUGE-2": 0.086634,
+        "ROUGE-L": 0.247494,
+        "METEOR": 0.190463,
+        "BLEU": 0.033186
        },
        "rank": 6
       },
@@ -1437,9 +1437,9 @@
       },
       {
        "team": "SOLID",
-       "method": "SOLID-RAG (Gemini 3.1 Flash Lite)",
+       "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T18:29:16.187853Z",
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
        "scores": {
         "BERTScore-F1": 0.50373,
         "BERTScore-P": 0.478635,
@@ -1570,10 +1570,27 @@
        "rank": 1
       },
       {
-       "team": "SOLID",
-       "method": "SOLID-RAG (Gemini 3.1 Flash Lite)",
+       "team": "DeshiQA",
+       "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-09T18:29:16.187853Z",
+       "submittedAt": "2026-12-10T12:31:16.949139Z",
+       "scores": {
+        "BERTScore-F1": 0.57144,
+        "BERTScore-P": 0.599542,
+        "BERTScore-R": 0.557582,
+        "ROUGE-1": 0.29863,
+        "ROUGE-2": 0.12148,
+        "ROUGE-L": 0.253911,
+        "METEOR": 0.218537,
+        "BLEU": 0.096412
+       },
+       "rank": 2
+      },
+      {
+       "team": "SOLID",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-10T06:37:04.111499Z",
        "scores": {
         "BERTScore-F1": 0.570762,
         "BERTScore-P": 0.570321,
@@ -1584,7 +1601,7 @@
         "METEOR": 0.237897,
         "BLEU": 0.082744
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Learners",
@@ -1601,7 +1618,7 @@
         "METEOR": 0.203939,
         "BLEU": 0.047427
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "NITM AI LAB",
@@ -1618,7 +1635,7 @@
         "METEOR": 0.210086,
         "BLEU": 0.059441
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Choturongo",
@@ -1634,23 +1651,6 @@
         "ROUGE-L": 0.224631,
         "METEOR": 0.209668,
         "BLEU": 0.04274
-       },
-       "rank": 5
-      },
-      {
-       "team": "DeshiQA",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-09T17:03:30.157279Z",
-       "scores": {
-        "BERTScore-F1": 0.544272,
-        "BERTScore-P": 0.587022,
-        "BERTScore-R": 0.518505,
-        "ROUGE-1": 0.247831,
-        "ROUGE-2": 0.070334,
-        "ROUGE-L": 0.207643,
-        "METEOR": 0.160551,
-        "BLEU": 0.032712
        },
        "rank": 6
       },
@@ -1744,5 +1744,5 @@
    }
   }
  ],
- "updated": "2026-12-10T06:53:00Z"
+ "updated": "2026-12-11T00:09:02Z"
 }
