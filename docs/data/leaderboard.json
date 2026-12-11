@@ -107,6 +107,23 @@
        "rank": 5
       },
       {
+       "team": "UpsideDown",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-11T11:56:06.546946Z",
+       "scores": {
+        "BERTScore-F1": 0.548696,
+        "BERTScore-P": 0.55898,
+        "BERTScore-R": 0.548712,
+        "ROUGE-1": 0.254844,
+        "ROUGE-2": 0.066519,
+        "ROUGE-L": 0.199659,
+        "METEOR": 0.174518,
+        "BLEU": 0.036415
+       },
+       "rank": 6
+      },
+      {
        "team": "Choturongo",
        "method": "",
        "baseline": false,
@@ -120,23 +137,6 @@
         "ROUGE-L": 0.197461,
         "METEOR": 0.162052,
         "BLEU": 0.031659
-       },
-       "rank": 6
-      },
-      {
-       "team": "UpsideDown",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-08T08:00:42.051467Z",
-       "scores": {
-        "BERTScore-F1": 0.531756,
-        "BERTScore-P": 0.526557,
-        "BERTScore-R": 0.547087,
-        "ROUGE-1": 0.234143,
-        "ROUGE-2": 0.052005,
-        "ROUGE-L": 0.179878,
-        "METEOR": 0.165465,
-        "BLEU": 0.027126
        },
        "rank": 7
       },
@@ -1744,5 +1744,5 @@
    }
   }
  ],
- "updated": "2026-12-11T00:09:02Z"
+ "updated": "2026-12-11T15:02:07Z"
 }
