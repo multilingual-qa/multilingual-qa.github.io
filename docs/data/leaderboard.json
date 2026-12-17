@@ -158,6 +158,23 @@
        "rank": 8
       },
       {
+       "team": "_rahman",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-17T04:30:16.993003Z",
+       "scores": {
+        "BERTScore-F1": 0.528233,
+        "BERTScore-P": 0.596582,
+        "BERTScore-R": 0.483302,
+        "ROUGE-1": 0.229495,
+        "ROUGE-2": 0.066597,
+        "ROUGE-L": 0.201044,
+        "METEOR": 0.132841,
+        "BLEU": 0.020647
+       },
+       "rank": 9
+      },
+      {
        "team": "BanglaCraft",
        "method": "",
        "baseline": false,
@@ -172,7 +189,7 @@
         "METEOR": 0.126538,
         "BLEU": 0.018926
        },
-       "rank": 9
+       "rank": 10
       },
       {
        "team": "IUBAT-RaRa",
@@ -189,7 +206,7 @@
         "METEOR": 0.139365,
         "BLEU": 0.043671
        },
-       "rank": 10
+       "rank": 11
       },
       {
        "team": "LinguaMind AI",
@@ -206,7 +223,7 @@
         "METEOR": 0.116627,
         "BLEU": 0.018758
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BLP27_Organizers",
@@ -240,7 +257,7 @@
         "METEOR": 0.102516,
         "BLEU": 0.008157
        },
-       "rank": 12
+       "rank": 13
       },
       {
        "team": "Alpha",
@@ -256,23 +273,6 @@
         "ROUGE-L": 0.126954,
         "METEOR": 0.100423,
         "BLEU": 0.027603
-       },
-       "rank": 13
-      },
-      {
-       "team": "_rahman",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-16T06:32:44.679749Z",
-       "scores": {
-        "BERTScore-F1": 0.459303,
-        "BERTScore-P": 0.468188,
-        "BERTScore-R": 0.458823,
-        "ROUGE-1": 0.153679,
-        "ROUGE-2": 0.02224,
-        "ROUGE-L": 0.12767,
-        "METEOR": 0.094601,
-        "BLEU": 0.010198
        },
        "rank": 14
       }
@@ -1897,5 +1897,5 @@
    }
   }
  ],
- "updated": "2026-12-17T00:56:17Z"
+ "updated": "2026-12-17T07:17:01Z"
 }
