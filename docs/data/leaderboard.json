@@ -243,6 +243,23 @@
        "rank": 12
       },
       {
+       "team": "Alpha",
+       "method": "BGE Single32",
+       "baseline": false,
+       "submittedAt": "2026-12-16T23:43:38.308254Z",
+       "scores": {
+        "BERTScore-F1": 0.466936,
+        "BERTScore-P": 0.469326,
+        "BERTScore-R": 0.473604,
+        "ROUGE-1": 0.153855,
+        "ROUGE-2": 0.02783,
+        "ROUGE-L": 0.126954,
+        "METEOR": 0.100423,
+        "BLEU": 0.027603
+       },
+       "rank": 13
+      },
+      {
        "team": "_rahman",
        "method": "",
        "baseline": false,
@@ -257,7 +274,7 @@
         "METEOR": 0.094601,
         "BLEU": 0.010198
        },
-       "rank": 13
+       "rank": 14
       }
      ]
     },
@@ -981,6 +998,23 @@
         "BLEU": 0.009676
        },
        "rank": null
+      },
+      {
+       "team": "Alpha",
+       "method": "BGE Single32",
+       "baseline": false,
+       "submittedAt": "2026-12-16T23:43:38.308254Z",
+       "scores": {
+        "BERTScore-F1": 0.506652,
+        "BERTScore-P": 0.520012,
+        "BERTScore-R": 0.504926,
+        "ROUGE-1": 0.206592,
+        "ROUGE-2": 0.074124,
+        "ROUGE-L": 0.17629,
+        "METEOR": 0.148442,
+        "BLEU": 0.078442
+       },
+       "rank": 12
       }
      ]
     },
@@ -1863,5 +1897,5 @@
    }
   }
  ],
- "updated": "2026-12-16T08:03:22Z"
+ "updated": "2026-12-17T00:56:17Z"
 }
