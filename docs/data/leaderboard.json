@@ -195,7 +195,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.524366,
         "BERTScore-P": 0.591778,
@@ -380,7 +380,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.59374,
         "BERTScore-P": 0.638698,
@@ -565,7 +565,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.562001,
         "BERTScore-P": 0.620289,
@@ -750,7 +750,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.509055,
         "BERTScore-P": 0.554045,
@@ -1088,7 +1088,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.499552,
         "BERTScore-P": 0.575768,
@@ -1290,7 +1290,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.568471,
         "BERTScore-P": 0.651331,
@@ -1509,7 +1509,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.539581,
         "BERTScore-P": 0.601332,
@@ -1660,7 +1660,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.514719,
         "BERTScore-P": 0.539429,
@@ -1998,7 +1998,7 @@
        "team": "Kminds",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "submittedAt": "2026-12-18T17:15:02.870258Z",
        "scores": {
         "BERTScore-F1": 0.530581,
         "BERTScore-P": 0.591965,
@@ -2050,5 +2050,5 @@
    }
   }
  ],
- "updated": "2026-12-18T18:06:35Z"
+ "updated": "2026-12-18T21:57:33Z"
 }
