@@ -192,6 +192,23 @@
        "rank": 10
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.524366,
+        "BERTScore-P": 0.591778,
+        "BERTScore-R": 0.479873,
+        "ROUGE-1": 0.203611,
+        "ROUGE-2": 0.046368,
+        "ROUGE-L": 0.178757,
+        "METEOR": 0.111874,
+        "BLEU": 0.012897
+       },
+       "rank": 11
+      },
+      {
        "team": "BanglaCraft",
        "method": "",
        "baseline": false,
@@ -206,7 +223,7 @@
         "METEOR": 0.126538,
         "BLEU": 0.018926
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "IUBAT-RaRa",
@@ -223,7 +240,7 @@
         "METEOR": 0.139365,
         "BLEU": 0.043671
        },
-       "rank": 12
+       "rank": 13
       },
       {
        "team": "LinguaMind AI",
@@ -240,7 +257,7 @@
         "METEOR": 0.116627,
         "BLEU": 0.018758
        },
-       "rank": 13
+       "rank": 14
       },
       {
        "team": "BLP27_Organizers",
@@ -274,7 +291,7 @@
         "METEOR": 0.102516,
         "BLEU": 0.008157
        },
-       "rank": 14
+       "rank": 15
       }
      ]
     },
@@ -360,6 +377,23 @@
        "rank": 4
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.59374,
+        "BERTScore-P": 0.638698,
+        "BERTScore-R": 0.560462,
+        "ROUGE-1": 0.324228,
+        "ROUGE-2": 0.092648,
+        "ROUGE-L": 0.240027,
+        "METEOR": 0.204317,
+        "BLEU": 0.051256
+       },
+       "rank": 5
+      },
+      {
        "team": "Choturongo",
        "method": "",
        "baseline": false,
@@ -374,7 +408,7 @@
         "METEOR": 0.21083,
         "BLEU": 0.048261
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "LinguaMind AI",
@@ -391,7 +425,7 @@
         "METEOR": 0.21015,
         "BLEU": 0.078602
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "Dexter",
@@ -408,7 +442,7 @@
         "METEOR": 0.204793,
         "BLEU": 0.064489
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "IUBAT-RaRa",
@@ -425,7 +459,7 @@
         "METEOR": 0.183798,
         "BLEU": 0.049972
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "BLP27_Organizers",
@@ -459,7 +493,7 @@
         "METEOR": 0.168484,
         "BLEU": 0.042241
        },
-       "rank": 9
+       "rank": 10
       }
      ]
     },
@@ -528,6 +562,23 @@
        "rank": 3
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.562001,
+        "BERTScore-P": 0.620289,
+        "BERTScore-R": 0.524052,
+        "ROUGE-1": 0.271539,
+        "ROUGE-2": 0.080555,
+        "ROUGE-L": 0.253232,
+        "METEOR": 0.176089,
+        "BLEU": 0.020696
+       },
+       "rank": 4
+      },
+      {
        "team": "Choturongo",
        "method": "",
        "baseline": false,
@@ -542,7 +593,7 @@
         "METEOR": 0.165675,
         "BLEU": 0.025027
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "LinguaMind AI",
@@ -559,7 +610,7 @@
         "METEOR": 0.153493,
         "BLEU": 0.026693
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "IUBAT-RaRa",
@@ -576,7 +627,7 @@
         "METEOR": 0.162864,
         "BLEU": 0.03156
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "StrongBow",
@@ -593,7 +644,7 @@
         "METEOR": 0.142029,
         "BLEU": 0.007444
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "BLP27_Organizers",
@@ -627,7 +678,7 @@
         "METEOR": 0.114307,
         "BLEU": 0.017311
        },
-       "rank": 8
+       "rank": 9
       }
      ]
     },
@@ -696,6 +747,23 @@
        "rank": 3
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.509055,
+        "BERTScore-P": 0.554045,
+        "BERTScore-R": 0.483563,
+        "ROUGE-1": 0.183661,
+        "ROUGE-2": 0.051268,
+        "ROUGE-L": 0.163115,
+        "METEOR": 0.111191,
+        "BLEU": 0.01347
+       },
+       "rank": 4
+      },
+      {
        "team": "Choturongo",
        "method": "",
        "baseline": false,
@@ -710,7 +778,7 @@
         "METEOR": 0.186134,
         "BLEU": 0.051024
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "LinguaMind AI",
@@ -727,7 +795,7 @@
         "METEOR": 0.130856,
         "BLEU": 0.027143
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "BLP27_Organizers",
@@ -761,7 +829,7 @@
         "METEOR": 0.118087,
         "BLEU": 0.021407
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "IUBAT-RaRa",
@@ -778,7 +846,7 @@
         "METEOR": 0.14643,
         "BLEU": 0.047371
        },
-       "rank": 7
+       "rank": 8
       }
      ]
     },
@@ -848,18 +916,18 @@
       },
       {
        "team": "Alpha",
-       "method": "Joint BGE",
+       "method": "Joint BGE Risk 2B",
        "baseline": false,
-       "submittedAt": "2026-12-18T10:38:21.653792Z",
+       "submittedAt": "2026-12-18T15:16:35.539061Z",
        "scores": {
-        "BERTScore-F1": 0.579912,
-        "BERTScore-P": 0.604787,
-        "BERTScore-R": 0.571215,
-        "ROUGE-1": 0.317555,
-        "ROUGE-2": 0.189768,
-        "ROUGE-L": 0.285179,
-        "METEOR": 0.259495,
-        "BLEU": 0.192053
+        "BERTScore-F1": 0.583809,
+        "BERTScore-P": 0.60545,
+        "BERTScore-R": 0.577666,
+        "ROUGE-1": 0.323789,
+        "ROUGE-2": 0.194242,
+        "ROUGE-L": 0.291128,
+        "METEOR": 0.266046,
+        "BLEU": 0.196531
        },
        "rank": 4
       },
@@ -1015,6 +1083,23 @@
         "BLEU": 0.009676
        },
        "rank": null
+      },
+      {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.499552,
+        "BERTScore-P": 0.575768,
+        "BERTScore-R": 0.451844,
+        "ROUGE-1": 0.1723,
+        "ROUGE-2": 0.035742,
+        "ROUGE-L": 0.15093,
+        "METEOR": 0.091709,
+        "BLEU": 0.0099
+       },
+       "rank": 13
       }
      ]
     },
@@ -1202,6 +1287,23 @@
        "rank": 10
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.568471,
+        "BERTScore-P": 0.651331,
+        "BERTScore-R": 0.511056,
+        "ROUGE-1": 0.259422,
+        "ROUGE-2": 0.072067,
+        "ROUGE-L": 0.204744,
+        "METEOR": 0.145205,
+        "BLEU": 0.020749
+       },
+       "rank": 11
+      },
+      {
        "team": "StrongBow",
        "method": "",
        "baseline": false,
@@ -1216,7 +1318,7 @@
         "METEOR": 0.192295,
         "BLEU": 0.073741
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BLP27_Organizers",
@@ -1404,6 +1506,23 @@
        "rank": 9
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.539581,
+        "BERTScore-P": 0.601332,
+        "BERTScore-R": 0.499002,
+        "ROUGE-1": 0.245031,
+        "ROUGE-2": 0.069628,
+        "ROUGE-L": 0.228536,
+        "METEOR": 0.154576,
+        "BLEU": 0.015661
+       },
+       "rank": 10
+      },
+      {
        "team": "Prometheus",
        "method": "",
        "baseline": false,
@@ -1418,7 +1537,7 @@
         "METEOR": 0.163993,
         "BLEU": 0.033276
        },
-       "rank": 10
+       "rank": 11
       },
       {
        "team": "StrongBow",
@@ -1435,7 +1554,7 @@
         "METEOR": 0.152095,
         "BLEU": 0.016296
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BLP27_Organizers",
@@ -1538,6 +1657,23 @@
        "rank": 4
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.514719,
+        "BERTScore-P": 0.539429,
+        "BERTScore-R": 0.504003,
+        "ROUGE-1": 0.20312,
+        "ROUGE-2": 0.056306,
+        "ROUGE-L": 0.170053,
+        "METEOR": 0.133947,
+        "BLEU": 0.032526
+       },
+       "rank": 5
+      },
+      {
        "team": "Prometheus",
        "method": "",
        "baseline": false,
@@ -1552,7 +1688,7 @@
         "METEOR": 0.156155,
         "BLEU": 0.039204
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "Learners",
@@ -1569,7 +1705,7 @@
         "METEOR": 0.19935,
         "BLEU": 0.051164
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "SOLID",
@@ -1586,7 +1722,7 @@
         "METEOR": 0.21544,
         "BLEU": 0.071497
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "NITM AI LAB",
@@ -1603,7 +1739,7 @@
         "METEOR": 0.206764,
         "BLEU": 0.066768
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "LinguaMind AI",
@@ -1620,7 +1756,7 @@
         "METEOR": 0.14244,
         "BLEU": 0.0274
        },
-       "rank": 9
+       "rank": 10
       },
       {
        "team": "Choturongo",
@@ -1637,7 +1773,7 @@
         "METEOR": 0.205224,
         "BLEU": 0.038765
        },
-       "rank": 10
+       "rank": 11
       },
       {
        "team": "StrongBow",
@@ -1654,7 +1790,7 @@
         "METEOR": 0.129647,
         "BLEU": 0.040768
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BLP27_Organizers",
@@ -1859,6 +1995,23 @@
        "rank": 10
       },
       {
+       "team": "Kminds",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T17:09:28.187221Z",
+       "scores": {
+        "BERTScore-F1": 0.530581,
+        "BERTScore-P": 0.591965,
+        "BERTScore-R": 0.491476,
+        "ROUGE-1": 0.219968,
+        "ROUGE-2": 0.058436,
+        "ROUGE-L": 0.188566,
+        "METEOR": 0.131359,
+        "BLEU": 0.019709
+       },
+       "rank": 11
+      },
+      {
        "team": "StrongBow",
        "method": "",
        "baseline": false,
@@ -1873,7 +2026,7 @@
         "METEOR": 0.150658,
         "BLEU": 0.04064
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BLP27_Organizers",
@@ -1897,5 +2050,5 @@
    }
   }
  ],
- "updated": "2026-12-18T12:41:50Z"
+ "updated": "2026-12-18T18:06:35Z"
 }
