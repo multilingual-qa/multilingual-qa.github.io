@@ -39,6 +39,23 @@
        "rank": 1
       },
       {
+       "team": "Alpha",
+       "method": "BGE Minimum Risk",
+       "baseline": false,
+       "submittedAt": "2026-12-18T02:56:58.388214Z",
+       "scores": {
+        "BERTScore-F1": 0.577526,
+        "BERTScore-P": 0.603606,
+        "BERTScore-R": 0.567593,
+        "ROUGE-1": 0.311666,
+        "ROUGE-2": 0.181531,
+        "ROUGE-L": 0.279697,
+        "METEOR": 0.250772,
+        "BLEU": 0.181692
+       },
+       "rank": 2
+      },
+      {
        "team": "SOLID",
        "method": "SOLID-rag-2A-perlang",
        "baseline": false,
@@ -53,7 +70,7 @@
         "METEOR": 0.207296,
         "BLEU": 0.093949
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "Court of the Crimson King",
@@ -69,23 +86,6 @@
         "ROUGE-L": 0.277948,
         "METEOR": 0.261068,
         "BLEU": 0.189323
-       },
-       "rank": 3
-      },
-      {
-       "team": "Alpha",
-       "method": "BGE Listwise32",
-       "baseline": false,
-       "submittedAt": "2026-12-17T22:19:51.311892Z",
-       "scores": {
-        "BERTScore-F1": 0.567088,
-        "BERTScore-P": 0.592349,
-        "BERTScore-R": 0.559036,
-        "ROUGE-1": 0.304336,
-        "ROUGE-2": 0.179488,
-        "ROUGE-L": 0.272472,
-        "METEOR": 0.248247,
-        "BLEU": 0.180097
        },
        "rank": 4
       },
@@ -847,6 +847,23 @@
        "rank": 3
       },
       {
+       "team": "Alpha",
+       "method": "BGE Minimum Risk",
+       "baseline": false,
+       "submittedAt": "2026-12-18T02:56:58.388214Z",
+       "scores": {
+        "BERTScore-F1": 0.578446,
+        "BERTScore-P": 0.601365,
+        "BERTScore-R": 0.570797,
+        "ROUGE-1": 0.315068,
+        "ROUGE-2": 0.183241,
+        "ROUGE-L": 0.282791,
+        "METEOR": 0.254211,
+        "BLEU": 0.183441
+       },
+       "rank": 4
+      },
+      {
        "team": "NITM AI LAB",
        "method": "2B-04",
        "baseline": false,
@@ -861,7 +878,7 @@
         "METEOR": 0.192995,
         "BLEU": 0.064049
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "SOLID",
@@ -877,23 +894,6 @@
         "ROUGE-L": 0.235602,
         "METEOR": 0.207296,
         "BLEU": 0.093949
-       },
-       "rank": 5
-      },
-      {
-       "team": "Alpha",
-       "method": "BGE Listwise32",
-       "baseline": false,
-       "submittedAt": "2026-12-17T22:19:51.311892Z",
-       "scores": {
-        "BERTScore-F1": 0.570217,
-        "BERTScore-P": 0.593668,
-        "BERTScore-R": 0.563135,
-        "ROUGE-1": 0.308571,
-        "ROUGE-2": 0.182865,
-        "ROUGE-L": 0.276458,
-        "METEOR": 0.252442,
-        "BLEU": 0.184298
        },
        "rank": 6
       },
@@ -1897,5 +1897,5 @@
    }
   }
  ],
- "updated": "2026-12-17T23:37:50Z"
+ "updated": "2026-12-18T05:19:24Z"
 }
