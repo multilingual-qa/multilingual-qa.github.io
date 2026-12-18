@@ -40,18 +40,18 @@
       },
       {
        "team": "Alpha",
-       "method": "BGE Minimum Risk",
+       "method": "Joint BGE Risk 2A",
        "baseline": false,
-       "submittedAt": "2026-12-18T02:56:58.388214Z",
+       "submittedAt": "2026-12-18T12:20:41.256450Z",
        "scores": {
-        "BERTScore-F1": 0.577526,
-        "BERTScore-P": 0.603606,
-        "BERTScore-R": 0.567593,
-        "ROUGE-1": 0.311666,
-        "ROUGE-2": 0.181531,
-        "ROUGE-L": 0.279697,
-        "METEOR": 0.250772,
-        "BLEU": 0.181692
+        "BERTScore-F1": 0.581107,
+        "BERTScore-P": 0.603073,
+        "BERTScore-R": 0.574564,
+        "ROUGE-1": 0.319493,
+        "ROUGE-2": 0.189705,
+        "ROUGE-L": 0.286613,
+        "METEOR": 0.261445,
+        "BLEU": 0.19173
        },
        "rank": 2
       },
@@ -141,6 +141,23 @@
        "rank": 7
       },
       {
+       "team": "_rahman",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-18T11:39:18.328653Z",
+       "scores": {
+        "BERTScore-F1": 0.551866,
+        "BERTScore-P": 0.599883,
+        "BERTScore-R": 0.523818,
+        "ROUGE-1": 0.273926,
+        "ROUGE-2": 0.12896,
+        "ROUGE-L": 0.244918,
+        "METEOR": 0.194112,
+        "BLEU": 0.104491
+       },
+       "rank": 8
+      },
+      {
        "team": "UpsideDown",
        "method": "",
        "baseline": false,
@@ -155,7 +172,7 @@
         "METEOR": 0.174518,
         "BLEU": 0.036415
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "Choturongo",
@@ -171,23 +188,6 @@
         "ROUGE-L": 0.197461,
         "METEOR": 0.162052,
         "BLEU": 0.031659
-       },
-       "rank": 9
-      },
-      {
-       "team": "_rahman",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-17T04:30:16.993003Z",
-       "scores": {
-        "BERTScore-F1": 0.528233,
-        "BERTScore-P": 0.596582,
-        "BERTScore-R": 0.483302,
-        "ROUGE-1": 0.229495,
-        "ROUGE-2": 0.066597,
-        "ROUGE-L": 0.201044,
-        "METEOR": 0.132841,
-        "BLEU": 0.020647
        },
        "rank": 10
       },
@@ -848,18 +848,18 @@
       },
       {
        "team": "Alpha",
-       "method": "BGE Minimum Risk",
+       "method": "Joint BGE",
        "baseline": false,
-       "submittedAt": "2026-12-18T02:56:58.388214Z",
+       "submittedAt": "2026-12-18T10:38:21.653792Z",
        "scores": {
-        "BERTScore-F1": 0.578446,
-        "BERTScore-P": 0.601365,
-        "BERTScore-R": 0.570797,
-        "ROUGE-1": 0.315068,
-        "ROUGE-2": 0.183241,
-        "ROUGE-L": 0.282791,
-        "METEOR": 0.254211,
-        "BLEU": 0.183441
+        "BERTScore-F1": 0.579912,
+        "BERTScore-P": 0.604787,
+        "BERTScore-R": 0.571215,
+        "ROUGE-1": 0.317555,
+        "ROUGE-2": 0.189768,
+        "ROUGE-L": 0.285179,
+        "METEOR": 0.259495,
+        "BLEU": 0.192053
        },
        "rank": 4
       },
@@ -1897,5 +1897,5 @@
    }
   }
  ],
- "updated": "2026-12-18T05:19:24Z"
+ "updated": "2026-12-18T12:41:50Z"
 }
