@@ -898,6 +898,23 @@
        "rank": 2
       },
       {
+       "team": "Alpha",
+       "method": "Joint BGE Margin 2B",
+       "baseline": false,
+       "submittedAt": "2026-12-18T22:15:11.328716Z",
+       "scores": {
+        "BERTScore-F1": 0.584097,
+        "BERTScore-P": 0.606172,
+        "BERTScore-R": 0.577211,
+        "ROUGE-1": 0.323314,
+        "ROUGE-2": 0.192537,
+        "ROUGE-L": 0.290793,
+        "METEOR": 0.264214,
+        "BLEU": 0.193993
+       },
+       "rank": 3
+      },
+      {
        "team": "phatthachdau",
        "method": "Run 06",
        "baseline": false,
@@ -911,23 +928,6 @@
         "ROUGE-L": 0.275228,
         "METEOR": 0.231812,
         "BLEU": 0.133008
-       },
-       "rank": 3
-      },
-      {
-       "team": "Alpha",
-       "method": "Joint BGE Risk 2B",
-       "baseline": false,
-       "submittedAt": "2026-12-18T15:16:35.539061Z",
-       "scores": {
-        "BERTScore-F1": 0.583809,
-        "BERTScore-P": 0.60545,
-        "BERTScore-R": 0.577666,
-        "ROUGE-1": 0.323789,
-        "ROUGE-2": 0.194242,
-        "ROUGE-L": 0.291128,
-        "METEOR": 0.266046,
-        "BLEU": 0.196531
        },
        "rank": 4
       },
@@ -2050,5 +2050,5 @@
    }
   }
  ],
- "updated": "2026-12-18T21:57:33Z"
+ "updated": "2026-12-19T01:16:34Z"
 }
