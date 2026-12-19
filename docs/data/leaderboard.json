@@ -932,6 +932,23 @@
        "rank": 4
       },
       {
+       "team": "NITM AI LAB",
+       "method": "2B-05",
+       "baseline": false,
+       "submittedAt": "2026-12-19T13:24:28.689496Z",
+       "scores": {
+        "BERTScore-F1": 0.579288,
+        "BERTScore-P": 0.622904,
+        "BERTScore-R": 0.553187,
+        "ROUGE-1": 0.304846,
+        "ROUGE-2": 0.152093,
+        "ROUGE-L": 0.270162,
+        "METEOR": 0.222638,
+        "BLEU": 0.121036
+       },
+       "rank": 5
+      },
+      {
        "team": "PromptX",
        "method": "",
        "baseline": false,
@@ -945,23 +962,6 @@
         "ROUGE-L": 0.272844,
         "METEOR": 0.21193,
         "BLEU": 0.101588
-       },
-       "rank": 5
-      },
-      {
-       "team": "NITM AI LAB",
-       "method": "2B-04",
-       "baseline": false,
-       "submittedAt": "2026-12-15T15:01:27.951988Z",
-       "scores": {
-        "BERTScore-F1": 0.571969,
-        "BERTScore-P": 0.622301,
-        "BERTScore-R": 0.539313,
-        "ROUGE-1": 0.289188,
-        "ROUGE-2": 0.113123,
-        "ROUGE-L": 0.24712,
-        "METEOR": 0.192995,
-        "BLEU": 0.064049
        },
        "rank": 6
       },
@@ -1186,18 +1186,18 @@
       },
       {
        "team": "NITM AI LAB",
-       "method": "2B-04",
+       "method": "2B-05",
        "baseline": false,
-       "submittedAt": "2026-12-15T15:01:27.951988Z",
+       "submittedAt": "2026-12-19T13:24:28.689496Z",
        "scores": {
-        "BERTScore-F1": 0.616427,
-        "BERTScore-P": 0.623967,
-        "BERTScore-R": 0.613151,
-        "ROUGE-1": 0.377559,
-        "ROUGE-2": 0.129363,
-        "ROUGE-L": 0.268353,
-        "METEOR": 0.282648,
-        "BLEU": 0.106235
+        "BERTScore-F1": 0.631901,
+        "BERTScore-P": 0.639563,
+        "BERTScore-R": 0.628879,
+        "ROUGE-1": 0.407706,
+        "ROUGE-2": 0.194984,
+        "ROUGE-L": 0.318243,
+        "METEOR": 0.321559,
+        "BLEU": 0.198389
        },
        "rank": 5
       },
@@ -1911,18 +1911,18 @@
       },
       {
        "team": "NITM AI LAB",
-       "method": "2B-04",
+       "method": "2B-05",
        "baseline": false,
-       "submittedAt": "2026-12-15T15:01:27.951988Z",
+       "submittedAt": "2026-12-19T13:24:28.689496Z",
        "scores": {
-        "BERTScore-F1": 0.568458,
-        "BERTScore-P": 0.590091,
-        "BERTScore-R": 0.559708,
-        "ROUGE-1": 0.30047,
-        "ROUGE-2": 0.103589,
-        "ROUGE-L": 0.243128,
-        "METEOR": 0.221243,
-        "BLEU": 0.067819
+        "BERTScore-F1": 0.57108,
+        "BERTScore-P": 0.589852,
+        "BERTScore-R": 0.56565,
+        "ROUGE-1": 0.309229,
+        "ROUGE-2": 0.129473,
+        "ROUGE-L": 0.259526,
+        "METEOR": 0.236947,
+        "BLEU": 0.110082
        },
        "rank": 6
       },
@@ -2050,5 +2050,5 @@
    }
   }
  ],
- "updated": "2026-12-19T13:14:04Z"
+ "updated": "2026-12-19T17:38:20Z"
 }
