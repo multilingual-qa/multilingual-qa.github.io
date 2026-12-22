@@ -40,9 +40,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.583624,
         "BERTScore-P": 0.612697,
@@ -90,6 +90,23 @@
        "rank": 4
       },
       {
+       "team": "Court of the Crimson King",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T15:28:23.414379Z",
+       "scores": {
+        "BERTScore-F1": 0.577263,
+        "BERTScore-P": 0.581142,
+        "BERTScore-R": 0.586283,
+        "ROUGE-1": 0.319284,
+        "ROUGE-2": 0.180491,
+        "ROUGE-L": 0.280921,
+        "METEOR": 0.268767,
+        "BLEU": 0.184964
+       },
+       "rank": 5
+      },
+      {
        "team": "SOLID",
        "method": "SOLID-RAG-v5",
        "baseline": false,
@@ -103,23 +120,6 @@
         "ROUGE-L": 0.238076,
         "METEOR": 0.210977,
         "BLEU": 0.095843
-       },
-       "rank": 5
-      },
-      {
-       "team": "Court of the Crimson King",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-11-15T18:36:20.354466Z",
-       "scores": {
-        "BERTScore-F1": 0.570541,
-        "BERTScore-P": 0.574996,
-        "BERTScore-R": 0.577843,
-        "ROUGE-1": 0.314308,
-        "ROUGE-2": 0.178814,
-        "ROUGE-L": 0.277948,
-        "METEOR": 0.261068,
-        "BLEU": 0.189323
        },
        "rank": 6
       },
@@ -326,6 +326,23 @@
        "rank": 1
       },
       {
+       "team": "Learners",
+       "method": "mix_v12",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "scores": {
+        "BERTScore-F1": 0.647139,
+        "BERTScore-P": 0.653991,
+        "BERTScore-R": 0.645584,
+        "ROUGE-1": 0.428722,
+        "ROUGE-2": 0.236059,
+        "ROUGE-L": 0.351358,
+        "METEOR": 0.351349,
+        "BLEU": 0.242311
+       },
+       "rank": 2
+      },
+      {
        "team": "FAGJ",
        "method": "",
        "baseline": false,
@@ -339,23 +356,6 @@
         "ROUGE-L": 0.335196,
         "METEOR": 0.341471,
         "BLEU": 0.219213
-       },
-       "rank": 2
-      },
-      {
-       "team": "Learners",
-       "method": "mix_v10",
-       "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
-       "scores": {
-        "BERTScore-F1": 0.633605,
-        "BERTScore-P": 0.644489,
-        "BERTScore-R": 0.628127,
-        "ROUGE-1": 0.40128,
-        "ROUGE-2": 0.205603,
-        "ROUGE-L": 0.326232,
-        "METEOR": 0.317395,
-        "BLEU": 0.212744
        },
        "rank": 3
       },
@@ -529,9 +529,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.581937,
         "BERTScore-P": 0.619875,
@@ -731,9 +731,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.531252,
         "BERTScore-P": 0.521865,
@@ -950,9 +950,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.580285,
         "BERTScore-P": 0.614162,
@@ -1100,6 +1100,23 @@
         "BLEU": 0.009676
        },
        "rank": null
+      },
+      {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "scores": {
+        "BERTScore-F1": 0.449644,
+        "BERTScore-P": 0.4842,
+        "BERTScore-R": 0.435691,
+        "ROUGE-1": 0.144677,
+        "ROUGE-2": 0.036908,
+        "ROUGE-L": 0.133792,
+        "METEOR": 0.097974,
+        "BLEU": 0.007877
+       },
+       "rank": 14
       }
      ]
     },
@@ -1203,9 +1220,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.633426,
         "BERTScore-P": 0.644378,
@@ -1336,6 +1353,23 @@
         "BLEU": 0.044118
        },
        "rank": null
+      },
+      {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "scores": {
+        "BERTScore-F1": 0.49177,
+        "BERTScore-P": 0.523766,
+        "BERTScore-R": 0.470067,
+        "ROUGE-1": 0.212029,
+        "ROUGE-2": 0.053262,
+        "ROUGE-L": 0.176726,
+        "METEOR": 0.150703,
+        "BLEU": 0.020856
+       },
+       "rank": 13
       }
      ]
     },
@@ -1572,6 +1606,23 @@
         "BLEU": 0.014153
        },
        "rank": null
+      },
+      {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "scores": {
+        "BERTScore-F1": 0.489249,
+        "BERTScore-P": 0.543852,
+        "BERTScore-R": 0.457026,
+        "ROUGE-1": 0.185524,
+        "ROUGE-2": 0.054651,
+        "ROUGE-L": 0.177606,
+        "METEOR": 0.134053,
+        "BLEU": 0.009198
+       },
+       "rank": 13
       }
      ]
     },
@@ -1808,6 +1859,23 @@
         "BLEU": 0.021763
        },
        "rank": null
+      },
+      {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "scores": {
+        "BERTScore-F1": 0.433929,
+        "BERTScore-P": 0.447712,
+        "BERTScore-R": 0.434713,
+        "ROUGE-1": 0.125386,
+        "ROUGE-2": 0.03419,
+        "ROUGE-L": 0.114881,
+        "METEOR": 0.102387,
+        "BLEU": 0.007545
+       },
+       "rank": 13
       }
      ]
     },
@@ -1894,9 +1962,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v10",
+       "method": "mix_v12",
        "baseline": false,
-       "submittedAt": "2026-12-22T06:29:12.688083Z",
+       "submittedAt": "2026-12-22T17:19:58.868062Z",
        "scores": {
         "BERTScore-F1": 0.575778,
         "BERTScore-P": 0.592825,
@@ -2044,11 +2112,28 @@
         "BLEU": 0.022428
        },
        "rank": null
+      },
+      {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "scores": {
+        "BERTScore-F1": 0.466148,
+        "BERTScore-P": 0.499882,
+        "BERTScore-R": 0.449374,
+        "ROUGE-1": 0.166904,
+        "ROUGE-2": 0.044753,
+        "ROUGE-L": 0.150751,
+        "METEOR": 0.121279,
+        "BLEU": 0.011369
+       },
+       "rank": 13
       }
      ]
     }
    }
   }
  ],
- "updated": "2026-12-22T11:33:50Z"
+ "updated": "2026-12-22T19:17:56Z"
 }
