@@ -1526,7 +1526,7 @@
        "team": "PromptX",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-19T06:23:21.418148Z",
+       "submittedAt": "2026-12-23T14:02:18.752563Z",
        "scores": {
         "BERTScore-F1": 0.560581,
         "BERTScore-P": 0.584568,
@@ -1674,6 +1674,23 @@
        "rank": 2
       },
       {
+       "team": "PromptX",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-23T14:02:18.752563Z",
+       "scores": {
+        "BERTScore-F1": 0.525172,
+        "BERTScore-P": 0.52632,
+        "BERTScore-R": 0.540757,
+        "ROUGE-1": 0.261557,
+        "ROUGE-2": 0.107496,
+        "ROUGE-L": 0.224315,
+        "METEOR": 0.205964,
+        "BLEU": 0.103723
+       },
+       "rank": 3
+      },
+      {
        "team": "DeshiQA",
        "method": "",
        "baseline": false,
@@ -1688,7 +1705,7 @@
         "METEOR": 0.221763,
         "BLEU": 0.0939
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "phatthachdau",
@@ -1704,23 +1721,6 @@
         "ROUGE-L": 0.218592,
         "METEOR": 0.220122,
         "BLEU": 0.093486
-       },
-       "rank": 4
-      },
-      {
-       "team": "PromptX",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-14T14:57:20.678636Z",
-       "scores": {
-        "BERTScore-F1": 0.519564,
-        "BERTScore-P": 0.51659,
-        "BERTScore-R": 0.539726,
-        "ROUGE-1": 0.255044,
-        "ROUGE-2": 0.102312,
-        "ROUGE-L": 0.216447,
-        "METEOR": 0.204021,
-        "BLEU": 0.10252
        },
        "rank": 5
       },
@@ -1981,16 +1981,16 @@
        "team": "PromptX",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-19T06:23:21.418148Z",
+       "submittedAt": "2026-12-23T14:02:18.752563Z",
        "scores": {
-        "BERTScore-F1": 0.574551,
-        "BERTScore-P": 0.601153,
-        "BERTScore-R": 0.56303,
-        "ROUGE-1": 0.314621,
-        "ROUGE-2": 0.148441,
-        "ROUGE-L": 0.273965,
-        "METEOR": 0.236022,
-        "BLEU": 0.119626
+        "BERTScore-F1": 0.575233,
+        "BERTScore-P": 0.60424,
+        "BERTScore-R": 0.561626,
+        "ROUGE-1": 0.313856,
+        "ROUGE-2": 0.14714,
+        "ROUGE-L": 0.273578,
+        "METEOR": 0.23353,
+        "BLEU": 0.11686
        },
        "rank": 6
       },
@@ -2135,5 +2135,5 @@
    }
   }
  ],
- "updated": "2026-12-23T07:13:22Z"
+ "updated": "2026-12-23T14:53:31Z"
 }
