@@ -40,9 +40,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.583624,
         "BERTScore-P": 0.612697,
@@ -327,9 +327,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.647139,
         "BERTScore-P": 0.653991,
@@ -529,18 +529,18 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
-        "BERTScore-F1": 0.581937,
-        "BERTScore-P": 0.619875,
-        "BERTScore-R": 0.560084,
-        "ROUGE-1": 0.299043,
-        "ROUGE-2": 0.096932,
-        "ROUGE-L": 0.267782,
-        "METEOR": 0.212234,
-        "BLEU": 0.036212
+        "BERTScore-F1": 0.586489,
+        "BERTScore-P": 0.623946,
+        "BERTScore-R": 0.565239,
+        "ROUGE-1": 0.303991,
+        "ROUGE-2": 0.100098,
+        "ROUGE-L": 0.271051,
+        "METEOR": 0.215537,
+        "BLEU": 0.039363
        },
        "rank": 2
       },
@@ -731,9 +731,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.531252,
         "BERTScore-P": 0.521865,
@@ -950,9 +950,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.580285,
         "BERTScore-P": 0.614162,
@@ -1220,9 +1220,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.633426,
         "BERTScore-P": 0.644378,
@@ -1962,9 +1962,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v12",
+       "method": "mix_v13",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:19:58.868062Z",
+       "submittedAt": "2026-12-22T23:38:27.889293Z",
        "scores": {
         "BERTScore-F1": 0.575778,
         "BERTScore-P": 0.592825,
@@ -2135,5 +2135,5 @@
    }
   }
  ],
- "updated": "2026-12-22T19:17:56Z"
+ "updated": "2026-12-23T07:13:22Z"
 }
