@@ -1068,6 +1068,23 @@
        "rank": 12
       },
       {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-23T14:33:30.467018Z",
+       "scores": {
+        "BERTScore-F1": 0.509279,
+        "BERTScore-P": 0.587491,
+        "BERTScore-R": 0.457646,
+        "ROUGE-1": 0.195835,
+        "ROUGE-2": 0.046583,
+        "ROUGE-L": 0.17453,
+        "METEOR": 0.104309,
+        "BLEU": 0.007888
+       },
+       "rank": 13
+      },
+      {
        "team": "LinguaMind AI",
        "method": "",
        "baseline": false,
@@ -1082,7 +1099,7 @@
         "METEOR": 0.119507,
         "BLEU": 0.020909
        },
-       "rank": 13
+       "rank": 14
       },
       {
        "team": "BLP27_Organizers",
@@ -1100,23 +1117,6 @@
         "BLEU": 0.009676
        },
        "rank": null
-      },
-      {
-       "team": "Odyssey",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-22T17:38:05.471725Z",
-       "scores": {
-        "BERTScore-F1": 0.449644,
-        "BERTScore-P": 0.4842,
-        "BERTScore-R": 0.435691,
-        "ROUGE-1": 0.144677,
-        "ROUGE-2": 0.036908,
-        "ROUGE-L": 0.133792,
-        "METEOR": 0.097974,
-        "BLEU": 0.007877
-       },
-       "rank": 14
       }
      ]
     },
@@ -1338,6 +1338,23 @@
        "rank": 12
       },
       {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-23T14:33:30.467018Z",
+       "scores": {
+        "BERTScore-F1": 0.548253,
+        "BERTScore-P": 0.59823,
+        "BERTScore-R": 0.510904,
+        "ROUGE-1": 0.283323,
+        "ROUGE-2": 0.076589,
+        "ROUGE-L": 0.219211,
+        "METEOR": 0.162774,
+        "BLEU": 0.039624
+       },
+       "rank": 13
+      },
+      {
        "team": "BLP27_Organizers",
        "method": "Baseline",
        "baseline": true,
@@ -1353,23 +1370,6 @@
         "BLEU": 0.044118
        },
        "rank": null
-      },
-      {
-       "team": "Odyssey",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-22T17:38:05.471725Z",
-       "scores": {
-        "BERTScore-F1": 0.49177,
-        "BERTScore-P": 0.523766,
-        "BERTScore-R": 0.470067,
-        "ROUGE-1": 0.212029,
-        "ROUGE-2": 0.053262,
-        "ROUGE-L": 0.176726,
-        "METEOR": 0.150703,
-        "BLEU": 0.020856
-       },
-       "rank": 13
       }
      ]
     },
@@ -1611,16 +1611,16 @@
        "team": "Odyssey",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "submittedAt": "2026-12-23T14:33:30.467018Z",
        "scores": {
-        "BERTScore-F1": 0.489249,
-        "BERTScore-P": 0.543852,
-        "BERTScore-R": 0.457026,
-        "ROUGE-1": 0.185524,
-        "ROUGE-2": 0.054651,
-        "ROUGE-L": 0.177606,
-        "METEOR": 0.134053,
-        "BLEU": 0.009198
+        "BERTScore-F1": 0.522539,
+        "BERTScore-P": 0.587858,
+        "BERTScore-R": 0.480573,
+        "ROUGE-1": 0.23844,
+        "ROUGE-2": 0.06345,
+        "ROUGE-L": 0.223778,
+        "METEOR": 0.145705,
+        "BLEU": 0.013397
        },
        "rank": 13
       }
@@ -1844,6 +1844,23 @@
        "rank": 12
       },
       {
+       "team": "Odyssey",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-23T14:33:30.467018Z",
+       "scores": {
+        "BERTScore-F1": 0.471261,
+        "BERTScore-P": 0.495999,
+        "BERTScore-R": 0.46074,
+        "ROUGE-1": 0.181626,
+        "ROUGE-2": 0.049194,
+        "ROUGE-L": 0.154254,
+        "METEOR": 0.116977,
+        "BLEU": 0.02009
+       },
+       "rank": 13
+      },
+      {
        "team": "BLP27_Organizers",
        "method": "Baseline",
        "baseline": true,
@@ -1859,23 +1876,6 @@
         "BLEU": 0.021763
        },
        "rank": null
-      },
-      {
-       "team": "Odyssey",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-22T17:38:05.471725Z",
-       "scores": {
-        "BERTScore-F1": 0.433929,
-        "BERTScore-P": 0.447712,
-        "BERTScore-R": 0.434713,
-        "ROUGE-1": 0.125386,
-        "ROUGE-2": 0.03419,
-        "ROUGE-L": 0.114881,
-        "METEOR": 0.102387,
-        "BLEU": 0.007545
-       },
-       "rank": 13
       }
      ]
     },
@@ -2117,16 +2117,16 @@
        "team": "Odyssey",
        "method": "",
        "baseline": false,
-       "submittedAt": "2026-12-22T17:38:05.471725Z",
+       "submittedAt": "2026-12-23T14:33:30.467018Z",
        "scores": {
-        "BERTScore-F1": 0.466148,
-        "BERTScore-P": 0.499882,
-        "BERTScore-R": 0.449374,
-        "ROUGE-1": 0.166904,
-        "ROUGE-2": 0.044753,
-        "ROUGE-L": 0.150751,
-        "METEOR": 0.121279,
-        "BLEU": 0.011369
+        "BERTScore-F1": 0.512833,
+        "BERTScore-P": 0.567394,
+        "BERTScore-R": 0.477466,
+        "ROUGE-1": 0.224806,
+        "ROUGE-2": 0.058954,
+        "ROUGE-L": 0.192943,
+        "METEOR": 0.132441,
+        "BLEU": 0.02025
        },
        "rank": 13
       }
@@ -2135,5 +2135,5 @@
    }
   }
  ],
- "updated": "2026-12-23T14:53:31Z"
+ "updated": "2026-12-23T20:40:19Z"
 }
