@@ -1086,7 +1086,7 @@
       },
       {
        "team": "oldtown",
-       "method": "Gemma4 12B RAG",
+       "method": "",
        "baseline": false,
        "submittedAt": "2026-12-26T15:29:29.964559Z",
        "scores": {
@@ -1373,7 +1373,7 @@
       },
       {
        "team": "oldtown",
-       "method": "Gemma4 12B RAG",
+       "method": "",
        "baseline": false,
        "submittedAt": "2026-12-26T15:29:29.964559Z",
        "scores": {
@@ -1541,7 +1541,7 @@
       },
       {
        "team": "oldtown",
-       "method": "Gemma4 12B RAG",
+       "method": "",
        "baseline": false,
        "submittedAt": "2026-12-26T15:29:29.964559Z",
        "scores": {
@@ -1845,7 +1845,7 @@
       },
       {
        "team": "oldtown",
-       "method": "Gemma4 12B RAG",
+       "method": "",
        "baseline": false,
        "submittedAt": "2026-12-26T15:29:29.964559Z",
        "scores": {
@@ -2115,7 +2115,7 @@
       },
       {
        "team": "oldtown",
-       "method": "Gemma4 12B RAG",
+       "method": "",
        "baseline": false,
        "submittedAt": "2026-12-26T15:29:29.964559Z",
        "scores": {
@@ -2373,5 +2373,5 @@
    }
   }
  ],
- "updated": "2026-12-26T16:22:07Z"
+ "updated": "2026-12-26T20:52:03Z"
 }
