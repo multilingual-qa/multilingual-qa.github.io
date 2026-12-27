@@ -1069,9 +1069,9 @@
       },
       {
        "team": "oldtown",
-       "method": "v5",
+       "method": "v6",
        "baseline": false,
-       "submittedAt": "2026-12-27T06:00:28.286333Z",
+       "submittedAt": "2026-12-27T17:10:35.847817Z",
        "scores": {
         "BERTScore-F1": 0.574862,
         "BERTScore-P": 0.617726,
@@ -1355,6 +1355,23 @@
        "rank": 7
       },
       {
+       "team": "oldtown",
+       "method": "v6",
+       "baseline": false,
+       "submittedAt": "2026-12-27T17:10:35.847817Z",
+       "scores": {
+        "BERTScore-F1": 0.635273,
+        "BERTScore-P": 0.659226,
+        "BERTScore-R": 0.620254,
+        "ROUGE-1": 0.412056,
+        "ROUGE-2": 0.220507,
+        "ROUGE-L": 0.339111,
+        "METEOR": 0.321836,
+        "BLEU": 0.211598
+       },
+       "rank": 8
+      },
+      {
        "team": "NITM AI LAB",
        "method": "2B-05",
        "baseline": false,
@@ -1368,23 +1385,6 @@
         "ROUGE-L": 0.318243,
         "METEOR": 0.321559,
         "BLEU": 0.198389
-       },
-       "rank": 8
-      },
-      {
-       "team": "oldtown",
-       "method": "v5",
-       "baseline": false,
-       "submittedAt": "2026-12-27T06:00:28.286333Z",
-       "scores": {
-        "BERTScore-F1": 0.629697,
-        "BERTScore-P": 0.654219,
-        "BERTScore-R": 0.614252,
-        "ROUGE-1": 0.403616,
-        "ROUGE-2": 0.20653,
-        "ROUGE-L": 0.327921,
-        "METEOR": 0.312369,
-        "BLEU": 0.198775
        },
        "rank": 9
       },
@@ -1541,9 +1541,9 @@
       },
       {
        "team": "oldtown",
-       "method": "v5",
+       "method": "v6",
        "baseline": false,
-       "submittedAt": "2026-12-27T06:00:28.286333Z",
+       "submittedAt": "2026-12-27T17:10:35.847817Z",
        "scores": {
         "BERTScore-F1": 0.629079,
         "BERTScore-P": 0.67081,
@@ -1862,9 +1862,9 @@
       },
       {
        "team": "oldtown",
-       "method": "v5",
+       "method": "v6",
        "baseline": false,
-       "submittedAt": "2026-12-27T06:00:28.286333Z",
+       "submittedAt": "2026-12-27T17:10:35.847817Z",
        "scores": {
         "BERTScore-F1": 0.543631,
         "BERTScore-P": 0.551252,
@@ -2114,6 +2114,23 @@
        "rank": 1
       },
       {
+       "team": "oldtown",
+       "method": "v6",
+       "baseline": false,
+       "submittedAt": "2026-12-27T17:10:35.847817Z",
+       "scores": {
+        "BERTScore-F1": 0.595711,
+        "BERTScore-P": 0.624753,
+        "BERTScore-R": 0.583549,
+        "ROUGE-1": 0.351768,
+        "ROUGE-2": 0.192585,
+        "ROUGE-L": 0.309787,
+        "METEOR": 0.278498,
+        "BLEU": 0.171503
+       },
+       "rank": 2
+      },
+      {
        "team": "Team_ss",
        "method": "",
        "baseline": false,
@@ -2127,23 +2144,6 @@
         "ROUGE-L": 0.293139,
         "METEOR": 0.254667,
         "BLEU": 0.131516
-       },
-       "rank": 2
-      },
-      {
-       "team": "oldtown",
-       "method": "v5",
-       "baseline": false,
-       "submittedAt": "2026-12-27T06:00:28.286333Z",
-       "scores": {
-        "BERTScore-F1": 0.594317,
-        "BERTScore-P": 0.623501,
-        "BERTScore-R": 0.582048,
-        "ROUGE-1": 0.349658,
-        "ROUGE-2": 0.189091,
-        "ROUGE-L": 0.30699,
-        "METEOR": 0.276131,
-        "BLEU": 0.168297
        },
        "rank": 3
       },
@@ -2373,5 +2373,5 @@
    }
   }
  ],
- "updated": "2026-12-27T14:32:43Z"
+ "updated": "2026-12-27T19:44:51Z"
 }
