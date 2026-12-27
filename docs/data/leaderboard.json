@@ -23,9 +23,9 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.588066,
         "BERTScore-P": 0.624144,
@@ -125,9 +125,9 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
         "BERTScore-F1": 0.570017,
         "BERTScore-P": 0.606292,
@@ -344,9 +344,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.647139,
         "BERTScore-P": 0.653991,
@@ -378,18 +378,18 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
-        "BERTScore-F1": 0.612289,
-        "BERTScore-P": 0.620724,
-        "BERTScore-R": 0.609239,
-        "ROUGE-1": 0.395579,
-        "ROUGE-2": 0.218327,
-        "ROUGE-L": 0.329903,
-        "METEOR": 0.320378,
-        "BLEU": 0.231694
+        "BERTScore-F1": 0.63571,
+        "BERTScore-P": 0.654889,
+        "BERTScore-R": 0.624072,
+        "ROUGE-1": 0.414005,
+        "ROUGE-2": 0.231295,
+        "ROUGE-L": 0.346117,
+        "METEOR": 0.331473,
+        "BLEU": 0.233797
        },
        "rank": 4
       },
@@ -545,6 +545,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "Learners",
+       "method": "mix_v18",
+       "baseline": false,
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
+       "scores": {
+        "BERTScore-F1": 0.637039,
+        "BERTScore-P": 0.665365,
+        "BERTScore-R": 0.624999,
+        "ROUGE-1": 0.40023,
+        "ROUGE-2": 0.227521,
+        "ROUGE-L": 0.367388,
+        "METEOR": 0.330879,
+        "BLEU": 0.202706
+       },
+       "rank": 1
+      },
+      {
        "team": "SOLID",
        "method": "SOLID-RAG-v5",
        "baseline": false,
@@ -558,23 +575,6 @@
         "ROUGE-L": 0.264551,
         "METEOR": 0.256922,
         "BLEU": 0.067197
-       },
-       "rank": 1
-      },
-      {
-       "team": "Learners",
-       "method": "mix_v17",
-       "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
-       "scores": {
-        "BERTScore-F1": 0.595745,
-        "BERTScore-P": 0.628672,
-        "BERTScore-R": 0.578044,
-        "ROUGE-1": 0.31695,
-        "ROUGE-2": 0.11198,
-        "ROUGE-L": 0.28051,
-        "METEOR": 0.231459,
-        "BLEU": 0.047598
        },
        "rank": 2
       },
@@ -648,18 +648,18 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
-        "BERTScore-F1": 0.513659,
-        "BERTScore-P": 0.528037,
-        "BERTScore-R": 0.509528,
-        "ROUGE-1": 0.207144,
-        "ROUGE-2": 0.044612,
-        "ROUGE-L": 0.181765,
-        "METEOR": 0.142872,
-        "BLEU": 0.026467
+        "BERTScore-F1": 0.515682,
+        "BERTScore-P": 0.530861,
+        "BERTScore-R": 0.510567,
+        "ROUGE-1": 0.210014,
+        "ROUGE-2": 0.046803,
+        "ROUGE-L": 0.185851,
+        "METEOR": 0.145494,
+        "BLEU": 0.027734
        },
        "rank": 7
       },
@@ -748,9 +748,9 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.552037,
         "BERTScore-P": 0.56359,
@@ -833,9 +833,9 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
         "BERTScore-F1": 0.494316,
         "BERTScore-P": 0.482823,
@@ -933,9 +933,9 @@
      "entries": [
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.588041,
         "BERTScore-P": 0.625034,
@@ -1288,9 +1288,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.646672,
         "BERTScore-P": 0.654234,
@@ -1523,6 +1523,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "Learners",
+       "method": "mix_v18",
+       "baseline": false,
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
+       "scores": {
+        "BERTScore-F1": 0.637039,
+        "BERTScore-P": 0.665365,
+        "BERTScore-R": 0.624999,
+        "ROUGE-1": 0.40023,
+        "ROUGE-2": 0.227521,
+        "ROUGE-L": 0.367388,
+        "METEOR": 0.330879,
+        "BLEU": 0.202706
+       },
+       "rank": 1
+      },
+      {
        "team": "oldtown",
        "method": "v5",
        "baseline": false,
@@ -1537,7 +1554,7 @@
         "METEOR": 0.340333,
         "BLEU": 0.231537
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Choturongo",
@@ -1554,7 +1571,7 @@
         "METEOR": 0.272485,
         "BLEU": 0.05838
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "SOLID",
@@ -1571,7 +1588,7 @@
         "METEOR": 0.256922,
         "BLEU": 0.067197
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "Team_ss",
@@ -1588,7 +1605,7 @@
         "METEOR": 0.212023,
         "BLEU": 0.043484
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "phatthachdau",
@@ -1604,23 +1621,6 @@
         "ROUGE-L": 0.255735,
         "METEOR": 0.219808,
         "BLEU": 0.05301
-       },
-       "rank": 5
-      },
-      {
-       "team": "Learners",
-       "method": "(mix_v7)",
-       "baseline": false,
-       "submittedAt": "2026-12-02T05:36:10.972411Z",
-       "scores": {
-        "BERTScore-F1": 0.581559,
-        "BERTScore-P": 0.619866,
-        "BERTScore-R": 0.559572,
-        "ROUGE-1": 0.300037,
-        "ROUGE-2": 0.095584,
-        "ROUGE-L": 0.268027,
-        "METEOR": 0.21239,
-        "BLEU": 0.035241
        },
        "rank": 6
       },
@@ -1711,18 +1711,18 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
-        "BERTScore-F1": 0.538121,
-        "BERTScore-P": 0.56435,
-        "BERTScore-R": 0.524825,
-        "ROUGE-1": 0.238351,
-        "ROUGE-2": 0.059803,
-        "ROUGE-L": 0.210784,
-        "METEOR": 0.163148,
-        "BLEU": 0.028373
+        "BERTScore-F1": 0.538716,
+        "BERTScore-P": 0.565502,
+        "BERTScore-R": 0.524814,
+        "ROUGE-1": 0.239344,
+        "ROUGE-2": 0.059602,
+        "ROUGE-L": 0.211591,
+        "METEOR": 0.162361,
+        "BLEU": 0.029121
        },
        "rank": 12
       },
@@ -1828,9 +1828,9 @@
       },
       {
        "team": "Learners",
-       "method": "mix_v17",
+       "method": "mix_v18",
        "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
        "scores": {
         "BERTScore-F1": 0.552037,
         "BERTScore-P": 0.56359,
@@ -1981,18 +1981,18 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
-        "BERTScore-F1": 0.498989,
-        "BERTScore-P": 0.491271,
-        "BERTScore-R": 0.524823,
-        "ROUGE-1": 0.237349,
-        "ROUGE-2": 0.096698,
-        "ROUGE-L": 0.200256,
-        "METEOR": 0.202247,
-        "BLEU": 0.104843
+        "BERTScore-F1": 0.499445,
+        "BERTScore-P": 0.491833,
+        "BERTScore-R": 0.525027,
+        "ROUGE-1": 0.238389,
+        "ROUGE-2": 0.097581,
+        "ROUGE-L": 0.200796,
+        "METEOR": 0.202687,
+        "BLEU": 0.10408
        },
        "rank": 11
       },
@@ -2097,6 +2097,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "Learners",
+       "method": "mix_v18",
+       "baseline": false,
+       "submittedAt": "2026-12-27T10:25:48.748333Z",
+       "scores": {
+        "BERTScore-F1": 0.605947,
+        "BERTScore-P": 0.627056,
+        "BERTScore-R": 0.598381,
+        "ROUGE-1": 0.360494,
+        "ROUGE-2": 0.18921,
+        "ROUGE-L": 0.313856,
+        "METEOR": 0.286786,
+        "BLEU": 0.173179
+       },
+       "rank": 1
+      },
+      {
        "team": "Team_ss",
        "method": "",
        "baseline": false,
@@ -2111,7 +2128,7 @@
         "METEOR": 0.254667,
         "BLEU": 0.131516
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "oldtown",
@@ -2127,23 +2144,6 @@
         "ROUGE-L": 0.30699,
         "METEOR": 0.276131,
         "BLEU": 0.168297
-       },
-       "rank": 2
-      },
-      {
-       "team": "Learners",
-       "method": "mix_v17",
-       "baseline": false,
-       "submittedAt": "2026-12-27T05:14:21.864099Z",
-       "scores": {
-        "BERTScore-F1": 0.590659,
-        "BERTScore-P": 0.611061,
-        "BERTScore-R": 0.583133,
-        "ROUGE-1": 0.333516,
-        "ROUGE-2": 0.155367,
-        "ROUGE-L": 0.286242,
-        "METEOR": 0.256311,
-        "BLEU": 0.132563
        },
        "rank": 3
       },
@@ -2251,18 +2251,18 @@
       },
       {
        "team": "CUET_Synthetica",
-       "method": "",
+       "method": "all_tracks_best.zip",
        "baseline": false,
-       "submittedAt": "2026-12-25T03:40:13.704148Z",
+       "submittedAt": "2026-12-27T12:21:40.354422Z",
        "scores": {
-        "BERTScore-F1": 0.564157,
-        "BERTScore-P": 0.583205,
-        "BERTScore-R": 0.559035,
-        "ROUGE-1": 0.300438,
-        "ROUGE-2": 0.139503,
-        "ROUGE-L": 0.258962,
-        "METEOR": 0.23378,
-        "BLEU": 0.130846
+        "BERTScore-F1": 0.564274,
+        "BERTScore-P": 0.583285,
+        "BERTScore-R": 0.559049,
+        "ROUGE-1": 0.300806,
+        "ROUGE-2": 0.139484,
+        "ROUGE-L": 0.259227,
+        "METEOR": 0.233582,
+        "BLEU": 0.13074
        },
        "rank": 10
       },
@@ -2373,5 +2373,5 @@
    }
   }
  ],
- "updated": "2026-12-27T07:11:34Z"
+ "updated": "2026-12-27T14:32:43Z"
 }
