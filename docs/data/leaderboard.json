@@ -664,6 +664,23 @@
        "rank": 5
       },
       {
+       "team": "Sheru Bhai",
+       "method": "",
+       "baseline": false,
+       "submittedAt": "2026-12-29T17:53:07.776751Z",
+       "scores": {
+        "BERTScore-F1": 0.544219,
+        "BERTScore-P": 0.604818,
+        "BERTScore-R": 0.504617,
+        "ROUGE-1": 0.250233,
+        "ROUGE-2": 0.075156,
+        "ROUGE-L": 0.231685,
+        "METEOR": 0.161708,
+        "BLEU": 0.020532
+       },
+       "rank": 6
+      },
+      {
        "team": "Choturongo",
        "method": "Qwen3-8B-2A-as-hi-en-FbetaMBR-LabPC",
        "baseline": false,
@@ -678,7 +695,7 @@
         "METEOR": 0.161523,
         "BLEU": 0.032086
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "LinguaMind AI",
@@ -695,7 +712,7 @@
         "METEOR": 0.153493,
         "BLEU": 0.026693
        },
-       "rank": 7
+       "rank": 8
       },
       {
        "team": "CUET_Synthetica",
@@ -712,7 +729,7 @@
         "METEOR": 0.145494,
         "BLEU": 0.027734
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "IUBAT-RaRa",
@@ -729,7 +746,7 @@
         "METEOR": 0.162864,
         "BLEU": 0.03156
        },
-       "rank": 9
+       "rank": 10
       },
       {
        "team": "StrongBow",
@@ -746,7 +763,7 @@
         "METEOR": 0.142029,
         "BLEU": 0.007444
        },
-       "rank": 10
+       "rank": 11
       },
       {
        "team": "BLP27_Organizers",
@@ -780,7 +797,7 @@
         "METEOR": 0.114307,
         "BLEU": 0.017311
        },
-       "rank": 11
+       "rank": 12
       }
      ]
     },
@@ -2526,5 +2543,5 @@
    }
   }
  ],
- "updated": "2026-12-29T09:31:27Z"
+ "updated": "2026-12-29T17:58:31Z"
 }
