@@ -227,18 +227,18 @@
       },
       {
        "team": "Junseong Park",
-       "method": "v3 ans_e5_z30",
+       "method": "v5 devpool_perlang2",
        "baseline": false,
-       "submittedAt": "2026-12-31T07:56:32.050420Z",
+       "submittedAt": "2026-12-31T14:50:25.270831Z",
        "scores": {
-        "BERTScore-F1": 0.550651,
-        "BERTScore-P": 0.562811,
-        "BERTScore-R": 0.551496,
-        "ROUGE-1": 0.280734,
-        "ROUGE-2": 0.150609,
-        "ROUGE-L": 0.248656,
-        "METEOR": 0.225313,
-        "BLEU": 0.158134
+        "BERTScore-F1": 0.558647,
+        "BERTScore-P": 0.574266,
+        "BERTScore-R": 0.556678,
+        "ROUGE-1": 0.292726,
+        "ROUGE-2": 0.162566,
+        "ROUGE-L": 0.26027,
+        "METEOR": 0.235464,
+        "BLEU": 0.165196
        },
        "rank": 13
       },
@@ -496,6 +496,23 @@
        "rank": 7
       },
       {
+       "team": "Junseong Park",
+       "method": "v5 devpool_perlang2",
+       "baseline": false,
+       "submittedAt": "2026-12-31T14:50:25.270831Z",
+       "scores": {
+        "BERTScore-F1": 0.603472,
+        "BERTScore-P": 0.613425,
+        "BERTScore-R": 0.600007,
+        "ROUGE-1": 0.383608,
+        "ROUGE-2": 0.211788,
+        "ROUGE-L": 0.319614,
+        "METEOR": 0.310216,
+        "BLEU": 0.226054
+       },
+       "rank": 8
+      },
+      {
        "team": "Choturongo",
        "method": "Qwen3-8B-2A-as-hi-en-FbetaMBR-LabPC",
        "baseline": false,
@@ -510,7 +527,7 @@
         "METEOR": 0.25755,
         "BLEU": 0.086227
        },
-       "rank": 8
+       "rank": 9
       },
       {
        "team": "Team_ss",
@@ -526,23 +543,6 @@
         "ROUGE-L": 0.25078,
         "METEOR": 0.20097,
         "BLEU": 0.051457
-       },
-       "rank": 9
-      },
-      {
-       "team": "Junseong Park",
-       "method": "v3 ans_e5_z30",
-       "baseline": false,
-       "submittedAt": "2026-12-31T07:56:32.050420Z",
-       "scores": {
-        "BERTScore-F1": 0.592304,
-        "BERTScore-P": 0.599577,
-        "BERTScore-R": 0.590804,
-        "ROUGE-1": 0.370158,
-        "ROUGE-2": 0.194611,
-        "ROUGE-L": 0.304932,
-        "METEOR": 0.296043,
-        "BLEU": 0.210686
        },
        "rank": 10
       },
@@ -869,18 +869,18 @@
       },
       {
        "team": "Junseong Park",
-       "method": "v3 ans_e5_z30",
+       "method": "v5 devpool_perlang2",
        "baseline": false,
-       "submittedAt": "2026-12-31T07:56:32.050420Z",
+       "submittedAt": "2026-12-31T14:50:25.270831Z",
        "scores": {
-        "BERTScore-F1": 0.478608,
-        "BERTScore-P": 0.483342,
-        "BERTScore-R": 0.483028,
-        "ROUGE-1": 0.175915,
-        "ROUGE-2": 0.029128,
-        "ROUGE-L": 0.154653,
-        "METEOR": 0.11849,
-        "BLEU": 0.020775
+        "BERTScore-F1": 0.484282,
+        "BERTScore-P": 0.494764,
+        "BERTScore-R": 0.483366,
+        "ROUGE-1": 0.184973,
+        "ROUGE-2": 0.033286,
+        "ROUGE-L": 0.16546,
+        "METEOR": 0.122372,
+        "BLEU": 0.020831
        },
        "rank": 13
       },
@@ -1071,18 +1071,18 @@
       },
       {
        "team": "Junseong Park",
-       "method": "v1 dense_e5",
+       "method": "v5 devpool_perlang2",
        "baseline": false,
-       "submittedAt": "2026-12-31T06:31:43.932980Z",
+       "submittedAt": "2026-12-31T14:50:25.270831Z",
        "scores": {
-        "BERTScore-F1": 0.478675,
-        "BERTScore-P": 0.472479,
-        "BERTScore-R": 0.503104,
-        "ROUGE-1": 0.215384,
-        "ROUGE-2": 0.086886,
-        "ROUGE-L": 0.181946,
-        "METEOR": 0.177301,
-        "BLEU": 0.094526
+        "BERTScore-F1": 0.485309,
+        "BERTScore-P": 0.469888,
+        "BERTScore-R": 0.521345,
+        "ROUGE-1": 0.232347,
+        "ROUGE-2": 0.10361,
+        "ROUGE-L": 0.195704,
+        "METEOR": 0.20575,
+        "BLEU": 0.105781
        },
        "rank": 10
       },
@@ -2679,5 +2679,5 @@
    }
   }
  ],
- "updated": "2026-12-31T10:50:39Z"
+ "updated": "2026-12-31T18:43:07Z"
 }
