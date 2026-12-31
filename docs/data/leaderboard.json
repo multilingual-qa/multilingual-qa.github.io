@@ -664,6 +664,23 @@
        "rank": 3
       },
       {
+       "team": "Kminds",
+       "method": "Latest",
+       "baseline": false,
+       "submittedAt": "2026-12-30T20:47:45.553057Z",
+       "scores": {
+        "BERTScore-F1": 0.624331,
+        "BERTScore-P": 0.647248,
+        "BERTScore-R": 0.618718,
+        "ROUGE-1": 0.396655,
+        "ROUGE-2": 0.246595,
+        "ROUGE-L": 0.369465,
+        "METEOR": 0.341378,
+        "BLEU": 0.264549
+       },
+       "rank": 4
+      },
+      {
        "team": "SOLID",
        "method": "SOLID-RAG-v5",
        "baseline": false,
@@ -678,7 +695,7 @@
         "METEOR": 0.256922,
         "BLEU": 0.067197
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Team_ss",
@@ -694,23 +711,6 @@
         "ROUGE-L": 0.270039,
         "METEOR": 0.205679,
         "BLEU": 0.039016
-       },
-       "rank": 5
-      },
-      {
-       "team": "Kminds",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-21T15:55:31.961122Z",
-       "scores": {
-        "BERTScore-F1": 0.567197,
-        "BERTScore-P": 0.599335,
-        "BERTScore-R": 0.549586,
-        "ROUGE-1": 0.276219,
-        "ROUGE-2": 0.083547,
-        "ROUGE-L": 0.244709,
-        "METEOR": 0.19313,
-        "BLEU": 0.038555
        },
        "rank": 6
       },
@@ -2611,5 +2611,5 @@
    }
   }
  ],
- "updated": "2026-12-30T21:21:00Z"
+ "updated": "2026-12-31T02:40:18Z"
 }
