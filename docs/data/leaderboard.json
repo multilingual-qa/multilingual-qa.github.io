@@ -277,6 +277,23 @@
        "rank": 15
       },
       {
+       "team": "Nabid USTC",
+       "method": "kNN retrieval + learned MBR",
+       "baseline": false,
+       "submittedAt": "2027-01-02T16:40:10.555615Z",
+       "scores": {
+        "BERTScore-F1": 0.535209,
+        "BERTScore-P": 0.564073,
+        "BERTScore-R": 0.52183,
+        "ROUGE-1": 0.252371,
+        "ROUGE-2": 0.13026,
+        "ROUGE-L": 0.226274,
+        "METEOR": 0.192052,
+        "BLEU": 0.127685
+       },
+       "rank": 16
+      },
+      {
        "team": "Test",
        "method": "",
        "baseline": false,
@@ -291,7 +308,7 @@
         "METEOR": 0.143964,
         "BLEU": 0.045134
        },
-       "rank": 16
+       "rank": 17
       },
       {
        "team": "BanglaCraft",
@@ -308,7 +325,7 @@
         "METEOR": 0.126538,
         "BLEU": 0.018926
        },
-       "rank": 17
+       "rank": 18
       },
       {
        "team": "IUBAT-RaRa",
@@ -325,7 +342,7 @@
         "METEOR": 0.139365,
         "BLEU": 0.043671
        },
-       "rank": 18
+       "rank": 19
       },
       {
        "team": "LinguaMind AI",
@@ -342,7 +359,7 @@
         "METEOR": 0.116627,
         "BLEU": 0.018758
        },
-       "rank": 19
+       "rank": 20
       },
       {
        "team": "BLP27_Organizers",
@@ -376,7 +393,7 @@
         "METEOR": 0.102516,
         "BLEU": 0.008157
        },
-       "rank": 20
+       "rank": 21
       }
      ]
     },
@@ -615,6 +632,23 @@
        "rank": 13
       },
       {
+       "team": "Nabid USTC",
+       "method": "kNN retrieval + learned MBR",
+       "baseline": false,
+       "submittedAt": "2027-01-02T16:40:10.555615Z",
+       "scores": {
+        "BERTScore-F1": 0.56622,
+        "BERTScore-P": 0.570919,
+        "BERTScore-R": 0.566441,
+        "ROUGE-1": 0.33915,
+        "ROUGE-2": 0.159088,
+        "ROUGE-L": 0.274609,
+        "METEOR": 0.265353,
+        "BLEU": 0.146628
+       },
+       "rank": 14
+      },
+      {
        "team": "BLP27_Organizers",
        "method": "Baseline",
        "baseline": true,
@@ -646,7 +680,7 @@
         "METEOR": 0.168484,
         "BLEU": 0.042241
        },
-       "rank": 14
+       "rank": 15
       }
      ]
     },
@@ -919,6 +953,23 @@
        "rank": 14
       },
       {
+       "team": "Nabid USTC",
+       "method": "kNN retrieval + learned MBR",
+       "baseline": false,
+       "submittedAt": "2027-01-02T16:40:10.555615Z",
+       "scores": {
+        "BERTScore-F1": 0.452215,
+        "BERTScore-P": 0.453756,
+        "BERTScore-R": 0.458442,
+        "ROUGE-1": 0.153539,
+        "ROUGE-2": 0.026248,
+        "ROUGE-L": 0.136222,
+        "METEOR": 0.102956,
+        "BLEU": 0.017046
+       },
+       "rank": 15
+      },
+      {
        "team": "DeshiQA",
        "method": "",
        "baseline": false,
@@ -933,7 +984,7 @@
         "METEOR": 0.114307,
         "BLEU": 0.017311
        },
-       "rank": 15
+       "rank": 16
       }
      ]
     },
@@ -1170,6 +1221,23 @@
         "BLEU": 0.047371
        },
        "rank": 12
+      },
+      {
+       "team": "Nabid USTC",
+       "method": "kNN retrieval + learned MBR",
+       "baseline": false,
+       "submittedAt": "2027-01-02T16:40:10.555615Z",
+       "scores": {
+        "BERTScore-F1": 0.462039,
+        "BERTScore-P": 0.447976,
+        "BERTScore-R": 0.49332,
+        "ROUGE-1": 0.202048,
+        "ROUGE-2": 0.074956,
+        "ROUGE-L": 0.165121,
+        "METEOR": 0.168022,
+        "BLEU": 0.067539
+       },
+       "rank": 13
       }
      ]
     },
@@ -2798,5 +2866,5 @@
    }
   }
  ],
- "updated": "2027-01-02T11:27:55Z"
+ "updated": "2027-01-02T18:22:05Z"
 }
