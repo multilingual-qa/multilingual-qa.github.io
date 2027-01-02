@@ -22,6 +22,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "Kminds",
+       "method": "ofr2",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
+       "scores": {
+        "BERTScore-F1": 0.603752,
+        "BERTScore-P": 0.626949,
+        "BERTScore-R": 0.595778,
+        "ROUGE-1": 0.354131,
+        "ROUGE-2": 0.21243,
+        "ROUGE-L": 0.318159,
+        "METEOR": 0.288433,
+        "BLEU": 0.203969
+       },
+       "rank": 1
+      },
+      {
        "team": "oldtown",
        "method": "v2.1",
        "baseline": false,
@@ -35,23 +52,6 @@
         "ROUGE-L": 0.308579,
         "METEOR": 0.272665,
         "BLEU": 0.180682
-       },
-       "rank": 1
-      },
-      {
-       "team": "Kminds",
-       "method": "ofr1",
-       "baseline": false,
-       "submittedAt": "2027-01-01T09:09:18.923272Z",
-       "scores": {
-        "BERTScore-F1": 0.597791,
-        "BERTScore-P": 0.621271,
-        "BERTScore-R": 0.590083,
-        "ROUGE-1": 0.346542,
-        "ROUGE-2": 0.206541,
-        "ROUGE-L": 0.311751,
-        "METEOR": 0.281461,
-        "BLEU": 0.199767
        },
        "rank": 2
       },
@@ -175,6 +175,23 @@
        "rank": 9
       },
       {
+       "team": "Junseong Park",
+       "method": "v11 mmarco-CE rerank (bn/hi/as) + v9 en",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:20:06.533003Z",
+       "scores": {
+        "BERTScore-F1": 0.568102,
+        "BERTScore-P": 0.581407,
+        "BERTScore-R": 0.568509,
+        "ROUGE-1": 0.307106,
+        "ROUGE-2": 0.177715,
+        "ROUGE-L": 0.273612,
+        "METEOR": 0.251975,
+        "BLEU": 0.184001
+       },
+       "rank": 10
+      },
+      {
        "team": "_rahman",
        "method": "",
        "baseline": false,
@@ -189,7 +206,7 @@
         "METEOR": 0.215314,
         "BLEU": 0.122194
        },
-       "rank": 10
+       "rank": 11
       },
       {
        "team": "Open Weight Human",
@@ -206,7 +223,7 @@
         "METEOR": 0.231407,
         "BLEU": 0.163822
        },
-       "rank": 11
+       "rank": 12
       },
       {
        "team": "BanglaBridge",
@@ -222,23 +239,6 @@
         "ROUGE-L": 0.25943,
         "METEOR": 0.220026,
         "BLEU": 0.134412
-       },
-       "rank": 12
-      },
-      {
-       "team": "Junseong Park",
-       "method": "v9 ce-rerank (en) + v5 devpool (bn/hi/as)",
-       "baseline": false,
-       "submittedAt": "2027-01-01T21:56:20.330405Z",
-       "scores": {
-        "BERTScore-F1": 0.558647,
-        "BERTScore-P": 0.574266,
-        "BERTScore-R": 0.556678,
-        "ROUGE-1": 0.292726,
-        "ROUGE-2": 0.162566,
-        "ROUGE-L": 0.26027,
-        "METEOR": 0.235464,
-        "BLEU": 0.165196
        },
        "rank": 13
       },
@@ -412,18 +412,18 @@
       },
       {
        "team": "Kminds",
-       "method": "ofr1",
+       "method": "ofr2",
        "baseline": false,
-       "submittedAt": "2027-01-01T09:09:18.923272Z",
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
        "scores": {
-        "BERTScore-F1": 0.653079,
-        "BERTScore-P": 0.675443,
-        "BERTScore-R": 0.63802,
-        "ROUGE-1": 0.439394,
-        "ROUGE-2": 0.257728,
-        "ROUGE-L": 0.370518,
-        "METEOR": 0.349219,
-        "BLEU": 0.245057
+        "BERTScore-F1": 0.655456,
+        "BERTScore-P": 0.678434,
+        "BERTScore-R": 0.639821,
+        "ROUGE-1": 0.441316,
+        "ROUGE-2": 0.259513,
+        "ROUGE-L": 0.372085,
+        "METEOR": 0.351026,
+        "BLEU": 0.245408
        },
        "rank": 2
       },
@@ -497,9 +497,9 @@
       },
       {
        "team": "Junseong Park",
-       "method": "v9 ce-rerank (en) + v5 devpool (bn/hi/as)",
+       "method": "v11 mmarco-CE rerank (bn/hi/as) + v9 en",
        "baseline": false,
-       "submittedAt": "2027-01-01T21:56:20.330405Z",
+       "submittedAt": "2027-01-02T02:20:06.533003Z",
        "scores": {
         "BERTScore-F1": 0.615593,
         "BERTScore-P": 0.624345,
@@ -903,18 +903,18 @@
       },
       {
        "team": "Junseong Park",
-       "method": "v9 ce-rerank (en) + v5 devpool (bn/hi/as)",
+       "method": "v11 mmarco-CE rerank (bn/hi/as) + v9 en",
        "baseline": false,
-       "submittedAt": "2027-01-01T21:56:20.330405Z",
+       "submittedAt": "2027-01-02T02:20:06.533003Z",
        "scores": {
-        "BERTScore-F1": 0.484282,
-        "BERTScore-P": 0.494764,
-        "BERTScore-R": 0.483366,
-        "ROUGE-1": 0.184973,
-        "ROUGE-2": 0.033286,
-        "ROUGE-L": 0.16546,
-        "METEOR": 0.122372,
-        "BLEU": 0.020831
+        "BERTScore-F1": 0.489143,
+        "BERTScore-P": 0.492911,
+        "BERTScore-R": 0.494775,
+        "ROUGE-1": 0.190105,
+        "ROUGE-2": 0.035424,
+        "ROUGE-L": 0.168455,
+        "METEOR": 0.131047,
+        "BLEU": 0.022865
        },
        "rank": 14
       },
@@ -1087,6 +1087,23 @@
        "rank": 8
       },
       {
+       "team": "Junseong Park",
+       "method": "v11 mmarco-CE rerank (bn/hi/as) + v9 en",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:20:06.533003Z",
+       "scores": {
+        "BERTScore-F1": 0.490771,
+        "BERTScore-P": 0.473536,
+        "BERTScore-R": 0.528787,
+        "ROUGE-1": 0.239532,
+        "ROUGE-2": 0.108098,
+        "ROUGE-L": 0.201294,
+        "METEOR": 0.213246,
+        "BLEU": 0.110575
+       },
+       "rank": 9
+      },
+      {
        "team": "LinguaMind AI",
        "method": "",
        "baseline": false,
@@ -1100,23 +1117,6 @@
         "ROUGE-L": 0.163763,
         "METEOR": 0.130856,
         "BLEU": 0.027143
-       },
-       "rank": 9
-      },
-      {
-       "team": "Junseong Park",
-       "method": "v9 ce-rerank (en) + v5 devpool (bn/hi/as)",
-       "baseline": false,
-       "submittedAt": "2027-01-01T21:56:20.330405Z",
-       "scores": {
-        "BERTScore-F1": 0.485309,
-        "BERTScore-P": 0.469888,
-        "BERTScore-R": 0.521345,
-        "ROUGE-1": 0.232347,
-        "ROUGE-2": 0.10361,
-        "ROUGE-L": 0.195704,
-        "METEOR": 0.20575,
-        "BLEU": 0.105781
        },
        "rank": 10
       },
@@ -1188,26 +1188,26 @@
      "entries": [
       {
        "team": "Kminds",
-       "method": "ofr1",
+       "method": "ofr2",
        "baseline": false,
-       "submittedAt": "2027-01-01T09:09:18.923272Z",
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
        "scores": {
-        "BERTScore-F1": 0.595572,
-        "BERTScore-P": 0.63369,
-        "BERTScore-R": 0.576381,
-        "ROUGE-1": 0.336418,
-        "ROUGE-2": 0.198275,
-        "ROUGE-L": 0.304656,
-        "METEOR": 0.264887,
-        "BLEU": 0.182014
+        "BERTScore-F1": 0.605818,
+        "BERTScore-P": 0.63166,
+        "BERTScore-R": 0.595243,
+        "ROUGE-1": 0.356619,
+        "ROUGE-2": 0.21502,
+        "ROUGE-L": 0.321311,
+        "METEOR": 0.288248,
+        "BLEU": 0.202069
        },
        "rank": 1
       },
       {
        "team": "ayush13",
-       "method": "gemma4-12b-lora-dpo-v3",
+       "method": "Gemma 4 12B LoRA + DPO + Wikipedia",
        "baseline": false,
-       "submittedAt": "2027-01-01T18:57:42.248032Z",
+       "submittedAt": "2027-01-02T02:50:41.256660Z",
        "scores": {
         "BERTScore-F1": 0.591258,
         "BERTScore-P": 0.628659,
@@ -1542,10 +1542,27 @@
        "rank": 1
       },
       {
-       "team": "ayush13",
-       "method": "gemma4-12b-lora-dpo-v3",
+       "team": "Kminds",
+       "method": "ofr2",
        "baseline": false,
-       "submittedAt": "2027-01-01T18:57:42.248032Z",
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
+       "scores": {
+        "BERTScore-F1": 0.650461,
+        "BERTScore-P": 0.672511,
+        "BERTScore-R": 0.63562,
+        "ROUGE-1": 0.436704,
+        "ROUGE-2": 0.253362,
+        "ROUGE-L": 0.367588,
+        "METEOR": 0.346016,
+        "BLEU": 0.240744
+       },
+       "rank": 2
+      },
+      {
+       "team": "ayush13",
+       "method": "Gemma 4 12B LoRA + DPO + Wikipedia",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:50:41.256660Z",
        "scores": {
         "BERTScore-F1": 0.649826,
         "BERTScore-P": 0.680156,
@@ -1556,7 +1573,7 @@
         "METEOR": 0.328827,
         "BLEU": 0.220276
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "PromptX",
@@ -1572,23 +1589,6 @@
         "ROUGE-L": 0.358634,
         "METEOR": 0.331936,
         "BLEU": 0.228493
-       },
-       "rank": 3
-      },
-      {
-       "team": "Kminds",
-       "method": "",
-       "baseline": false,
-       "submittedAt": "2026-12-22T03:26:57.683436Z",
-       "scores": {
-        "BERTScore-F1": 0.648973,
-        "BERTScore-P": 0.675804,
-        "BERTScore-R": 0.630859,
-        "ROUGE-1": 0.428386,
-        "ROUGE-2": 0.241909,
-        "ROUGE-L": 0.357601,
-        "METEOR": 0.337453,
-        "BLEU": 0.234589
        },
        "rank": 4
       },
@@ -1846,21 +1846,38 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
-       "team": "Kminds",
-       "method": "nas 3",
+       "team": "ayush13",
+       "method": "Gemma 4 12B LoRA + DPO + Wikipedia",
        "baseline": false,
-       "submittedAt": "2026-12-31T08:10:58.931265Z",
+       "submittedAt": "2027-01-02T02:50:41.256660Z",
        "scores": {
-        "BERTScore-F1": 0.64656,
-        "BERTScore-P": 0.665102,
-        "BERTScore-R": 0.642628,
-        "ROUGE-1": 0.425344,
-        "ROUGE-2": 0.274415,
-        "ROUGE-L": 0.396112,
-        "METEOR": 0.370515,
-        "BLEU": 0.285196
+        "BERTScore-F1": 0.666589,
+        "BERTScore-P": 0.693567,
+        "BERTScore-R": 0.655994,
+        "ROUGE-1": 0.452916,
+        "ROUGE-2": 0.294958,
+        "ROUGE-L": 0.422453,
+        "METEOR": 0.397546,
+        "BLEU": 0.302827
        },
        "rank": 1
+      },
+      {
+       "team": "Kminds",
+       "method": "ofr2",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
+       "scores": {
+        "BERTScore-F1": 0.649023,
+        "BERTScore-P": 0.655222,
+        "BERTScore-R": 0.659355,
+        "ROUGE-1": 0.429746,
+        "ROUGE-2": 0.287685,
+        "ROUGE-L": 0.401791,
+        "METEOR": 0.393906,
+        "BLEU": 0.324283
+       },
+       "rank": 2
       },
       {
        "team": "CUET_AL_Masaar",
@@ -1877,7 +1894,7 @@
         "METEOR": 0.365579,
         "BLEU": 0.253487
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "PromptX",
@@ -1894,7 +1911,7 @@
         "METEOR": 0.342767,
         "BLEU": 0.264364
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "Learners",
@@ -1911,7 +1928,7 @@
         "METEOR": 0.329576,
         "BLEU": 0.200701
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "oldtown",
@@ -1928,7 +1945,7 @@
         "METEOR": 0.340333,
         "BLEU": 0.231537
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "Choturongo",
@@ -1945,7 +1962,7 @@
         "METEOR": 0.272485,
         "BLEU": 0.05838
        },
-       "rank": 6
+       "rank": 7
       },
       {
        "team": "SOLID",
@@ -1961,23 +1978,6 @@
         "ROUGE-L": 0.264551,
         "METEOR": 0.256922,
         "BLEU": 0.067197
-       },
-       "rank": 7
-      },
-      {
-       "team": "ayush13",
-       "method": "gemma4-12b-lora-dpo-v3",
-       "baseline": false,
-       "submittedAt": "2027-01-01T18:57:42.248032Z",
-       "scores": {
-        "BERTScore-F1": 0.586791,
-        "BERTScore-P": 0.618533,
-        "BERTScore-R": 0.569286,
-        "ROUGE-1": 0.299481,
-        "ROUGE-2": 0.10509,
-        "ROUGE-L": 0.268291,
-        "METEOR": 0.221278,
-        "BLEU": 0.048457
        },
        "rank": 8
       },
@@ -2488,6 +2488,23 @@
      "orderBy": "BERTScore-F1",
      "entries": [
       {
+       "team": "ayush13",
+       "method": "Gemma 4 12B LoRA + DPO + Wikipedia",
+       "baseline": false,
+       "submittedAt": "2027-01-02T02:50:41.256660Z",
+       "scores": {
+        "BERTScore-F1": 0.608613,
+        "BERTScore-P": 0.631432,
+        "BERTScore-R": 0.600991,
+        "ROUGE-1": 0.3672,
+        "ROUGE-2": 0.201737,
+        "ROUGE-L": 0.321564,
+        "METEOR": 0.303418,
+        "BLEU": 0.196609
+       },
+       "rank": 1
+      },
+      {
        "team": "Learners",
        "method": "Learners_mix_v19_asWikiMBR",
        "baseline": false,
@@ -2502,24 +2519,24 @@
         "METEOR": 0.28646,
         "BLEU": 0.172677
        },
-       "rank": 1
+       "rank": 2
       },
       {
        "team": "Kminds",
-       "method": "nas 3",
+       "method": "ofr2",
        "baseline": false,
-       "submittedAt": "2026-12-31T08:10:58.931265Z",
+       "submittedAt": "2027-01-02T02:19:32.344936Z",
        "scores": {
-        "BERTScore-F1": 0.604769,
-        "BERTScore-P": 0.624462,
-        "BERTScore-R": 0.600268,
-        "ROUGE-1": 0.365996,
-        "ROUGE-2": 0.20926,
-        "ROUGE-L": 0.323113,
-        "METEOR": 0.301033,
-        "BLEU": 0.205663
+        "BERTScore-F1": 0.604906,
+        "BERTScore-P": 0.615221,
+        "BERTScore-R": 0.609674,
+        "ROUGE-1": 0.371441,
+        "ROUGE-2": 0.217946,
+        "ROUGE-L": 0.327872,
+        "METEOR": 0.315804,
+        "BLEU": 0.221869
        },
-       "rank": 2
+       "rank": 3
       },
       {
        "team": "oldtown",
@@ -2536,7 +2553,7 @@
         "METEOR": 0.282613,
         "BLEU": 0.171262
        },
-       "rank": 3
+       "rank": 4
       },
       {
        "team": "PromptX",
@@ -2553,7 +2570,7 @@
         "METEOR": 0.272853,
         "BLEU": 0.17424
        },
-       "rank": 4
+       "rank": 5
       },
       {
        "team": "Team_ss",
@@ -2570,7 +2587,7 @@
         "METEOR": 0.254667,
         "BLEU": 0.131516
        },
-       "rank": 5
+       "rank": 6
       },
       {
        "team": "CUET_AL_Masaar",
@@ -2586,23 +2603,6 @@
         "ROUGE-L": 0.302875,
         "METEOR": 0.292642,
         "BLEU": 0.190033
-       },
-       "rank": 6
-      },
-      {
-       "team": "ayush13",
-       "method": "gemma4-12b-lora-dpo-v3",
-       "baseline": false,
-       "submittedAt": "2027-01-01T18:57:42.248032Z",
-       "scores": {
-        "BERTScore-F1": 0.588663,
-        "BERTScore-P": 0.612674,
-        "BERTScore-R": 0.579314,
-        "ROUGE-1": 0.328842,
-        "ROUGE-2": 0.15427,
-        "ROUGE-L": 0.283023,
-        "METEOR": 0.259351,
-        "BLEU": 0.133016
        },
        "rank": 7
       },
@@ -2798,5 +2798,5 @@
    }
   }
  ],
- "updated": "2027-01-01T22:44:29Z"
+ "updated": "2027-01-02T03:28:09Z"
 }
